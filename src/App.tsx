@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { AudioScriptModal } from './components/AudioScriptModal';
 import { GameHud } from './components/GameHud';
 import { JourneyMap } from './components/JourneyMap';
 import { StatusModals } from './components/StatusModals';
@@ -41,6 +42,7 @@ export default function App() {
   const [summary, setSummary] = useState<RunSummary | null>(null);
   const [mapOpen, setMapOpen] = useState(false);
   const [mapInitialTab, setMapInitialTab] = useState<'map' | 'days'>('map');
+  const [scriptOpen, setScriptOpen] = useState(false);
 
   const toggleMap = useCallback(() => {
     setMapOpen((prev) => {
@@ -132,6 +134,10 @@ export default function App() {
       }
     }
 
+    if (params.get('script') === '1') {
+      setScriptOpen(true);
+    }
+
     return () => {
       engine.destroy();
       engineRef.current = null;
@@ -210,6 +216,7 @@ export default function App() {
           bestScore={hud.bestScore}
           onStart={handleStartBriefing}
           onOpenDaysAtlas={openDaysAtlas}
+          onOpenScript={() => setScriptOpen(true)}
         />
       )}
 
@@ -265,7 +272,10 @@ export default function App() {
         onLaunchChapter={handleStartBriefing}
         onLaunchDay={handleStartDayBriefing}
         onSpeak={handleSpeak}
+        onOpenScript={() => setScriptOpen(true)}
       />
+
+      <AudioScriptModal isOpen={scriptOpen} onClose={() => setScriptOpen(false)} />
     </main>
   );
 }

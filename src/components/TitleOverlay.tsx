@@ -8,6 +8,7 @@ interface TitleOverlayProps {
   bestScore: number;
   onStart: (chapterId: ChapterId) => void;
   onOpenDaysAtlas: () => void;
+  onOpenScript: () => void;
 }
 
 export function TitleOverlay({
@@ -16,19 +17,33 @@ export function TitleOverlay({
   bestScore,
   onStart,
   onOpenDaysAtlas,
+  onOpenScript,
 }: TitleOverlayProps) {
   const [showChapters, setShowChapters] = useState(false);
 
   return (
     <div className="fixed inset-0 z-20 flex flex-col justify-between p-6 sm:p-10 md:p-14 pointer-events-none">
       {/* Top quiet brand line — no SaaS pills or fake status dots */}
-      <div className="flex items-center justify-between text-xs tracking-widest uppercase text-[#F4C4B2]/75 font-medium">
+      <div className="flex items-center justify-between gap-3 text-xs tracking-widest uppercase text-[#F4C4B2]/75 font-medium">
         <span>56-Day Biological Odyssey · 6 Chapters &amp; 56 Daily Games</span>
-        {bestScore > 0 && (
-          <span className="font-mono-tabular text-[#FCD34D]">
-            Best Score {bestScore.toLocaleString()}
-          </span>
-        )}
+        <div className="flex items-center gap-3 pointer-events-auto">
+          {bestScore > 0 && (
+            <span className="font-mono-tabular text-[#FCD34D]">
+              Best Score {bestScore.toLocaleString()}
+            </span>
+          )}
+          <button
+            type="button"
+            data-testid="open-script-btn"
+            onClick={(e) => {
+              e.currentTarget.blur();
+              onOpenScript();
+            }}
+            className="px-3 py-1.5 rounded-lg hud-panel hover:border-[#FCD34D]/60 text-[#FEF08A] normal-case tracking-normal font-semibold text-xs transition-colors cursor-pointer whitespace-nowrap"
+          >
+            Audio Script (.txt)
+          </button>
+        </div>
       </div>
 
       {/* Left-third negative space composition leaving right oocyte centerpiece unobstructed */}
@@ -82,8 +97,8 @@ export function TitleOverlay({
         </div>
 
         <p className="text-[#F8DDD3]/90 text-base leading-relaxed mb-7 max-w-md hud-text-shadow">
-          Guide life from ovulation and molecular fertilization through molecular strand assembly,
-          neural closure, organogenesis, and fetal awakening with film briefings and English voice narration.
+          Guide human development from ovulation and molecular fertilization through cellular cleavage,
+          neural tube closure, organogenesis, and fetal awakening across fifty-six days.
         </p>
 
         {/* <= 3 clean primary menu actions */}

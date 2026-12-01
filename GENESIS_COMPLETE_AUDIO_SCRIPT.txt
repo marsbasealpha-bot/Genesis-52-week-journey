@@ -1,0 +1,715 @@
+GENESIS: THE 56-DAY ODYSSEY
+COMPLETE AUDIO SCRIPT: MEDICAL TECHNICAL NARRATION, HOW-TO-PLAY INSTRUCTIONS, IN-GAME CALLOUTS, AND SOUND DESIGN TEXT
+
+Note for Voice Recording: Read only the spoken lines below each heading. Do not read section titles or labels aloud.
+
+================================================================================
+PART 1: TITLE SCREEN, GENERAL CONTROLS, AND SYSTEM VOICE CUES
+================================================================================
+
+[Opening Title Narration]
+Welcome to Genesis: The Fifty-Six Day Odyssey. Follow the complete embryonic journey of human development from ovulation and fertilization through cellular division, neural tube closure, organogenesis, and the dawn of the fetal period.
+
+[General Controls Overview]
+Move and aim using the mouse, touch controls, or the W, A, S, and D keys. Trigger your active biological action with Spacebar or Left Click. Open the fifty-six day anatomical atlas with Tab, pause with P, toggle voice narration with V, and mute audio with M.
+
+[Low Cellular Integrity Warning]
+Cellular integrity is critical. Avoid hazards and collect energy to stabilize the cell.
+
+[Pause Cue]
+Simulation paused. Press Resume when ready to continue development.
+
+[Defeat / Retry Cue]
+Cellular integrity depleted. Press Try Again to resume this developmental stage.
+
+[Odyssey Victory Finale]
+Fetal awakening complete. At the close of Day Fifty-Six, all major organ primordia and limb structures are established as life crosses the threshold into the fetal period.
+
+================================================================================
+PART 2: CORE STORY CHAPTERS 1 THROUGH 6
+================================================================================
+
+--- CHAPTER 1: THE GREAT VOYAGE (OVULATION & FALLOPIAN RUN) ---
+
+[Medical Technical Narration]
+Chapter One: The Great Voyage. A mature secondary oocyte is released from the ovarian follicle and swept by finger-like fimbriae into the ciliated fallopian tube. Hundreds of millions of capacitated spermatozoa race upstream through viscous cervical mucus and patrolling mucosal macrophages toward the fallopian ampulla.
+
+[How to Play]
+Steer smoothly with the mouse or movement keys to ride the ciliated channel. Collect golden ATP energy orbs to refill your surge meter, rescue companion swimmers to restore cellular integrity, and press Spacebar or Click to unleash a Flagellar Surge that shatters cervical mucus webs and escapes swirling mucosal eddies. Watch for the crimson warning ring before immune macrophages lunge.
+
+[In-Game Callout: Cervical Mucus Cleared]
+Cervical mucus cleared. Watch out, immune macrophages are lunging ahead.
+
+[In-Game Callout: Ampulla Approaching]
+Approaching the fallopian ampulla. The glowing mature oocyte is just ahead.
+
+[Chapter 1 Complete]
+The Great Voyage complete. Preparing anatomical transition to the fallopian ampulla.
+
+--- CHAPTER 2: MOLECULAR FUSION (FERTILIZATION & ZONA REACTION) ---
+
+[Medical Technical Narration]
+Chapter Two: Molecular Fusion. Deep inside the fallopian ampulla, mammalian fertilization depends on precise molecular recognition. Sperm surface protein IZUMO1 binds directly to golden JUNO receptors on the oocyte membrane. The instant maternal and paternal genetic helices unite into a diploid genome, cortical granules trigger the zona reaction, hardening the zona pellucida into a crystalline barrier that prevents polyspermy.
+
+[How to Play]
+In Stage One, orbit the oocyte with your mouse or left and right keys. Align with each of the eight rotating golden JUNO receptor arcs and press Spacebar or Click to lock on while avoiding rival swimmers. Be ready for the oocyte to reverse rotation halfway through. In Stage Two, control the compact precision Zona Shield around the fertilizing egg. Aim the narrow cyan shield directly at incoming rival swimmers and pulse Spacebar or Click to deflect them until the crystalline barrier seals to one hundred percent.
+
+[In-Game Callout: Receptors Paired]
+All eight receptors paired. Maternal and paternal DNA double helices are fusing. Prepare the precision Zona Shield.
+
+[In-Game Callout: Zona Hardening]
+Zona pellucida hardening. Aim your narrow shield carefully and deflect incoming rival swimmers to prevent polyspermy.
+
+[Chapter 2 Complete]
+Molecular Fusion complete. Preparing anatomical transition into the uterine cavity.
+
+--- CHAPTER 3: CELLULAR BLOSSOM (CLEAVAGE, IMPLANTATION & HCG) ---
+
+[Medical Technical Narration]
+Chapter Three: Cellular Blossom. As the diploid zygote travels down the fallopian tube into the uterus, rapid mitotic cleavage divides it from two cells to four, eight, and sixteen cells without increasing overall volume. After compacting into a morula and hatching into a blastocyst, outer syncytiotrophoblast cells burrow into the vascular endometrium and secrete human chorionic gonadotropin, or hCG, signaling the ovarian corpus luteum to sustain progesterone.
+
+[How to Play]
+In Stage One, assemble organic nucleotide, lipid, and peptide complexes inside the molecular chamber. Move pieces left or right with A and D, rotate with W or Up Arrow, speed descent with S or Down Arrow, and press Spacebar to lock complete horizontal strands. In Stage Two, aim your implanted blastocyst at the moving golden Corpus Luteum and press Spacebar or Click to launch emerald hCG signals past violet barrier spores while dodging falling crimson decay spores.
+
+[In-Game Callout: Four-Cell Stage]
+Molecular strand synthesized. Rapid mitotic cleavage reaches the four-cell stage.
+
+[In-Game Callout: Eight-Cell Stage]
+Molecular strand synthesized. Rapid mitotic cleavage reaches the eight-cell stage.
+
+[In-Game Callout: Sixteen-Cell Stage]
+Molecular strand synthesized. Rapid mitotic cleavage reaches the sixteen-cell stage.
+
+[In-Game Callout: Blastocyst Implanted]
+Blastocyst successfully implanted in the vascular endometrium. Launch emerald hCG signals to sustain the golden corpus luteum.
+
+[In-Game Callout: Rising hCG Confirmed]
+Rising hCG confirmed. Progesterone levels stabilized and early gestation sustained.
+
+[Chapter 3 Complete]
+Cellular Blossom complete. Preparing anatomical transition to the dorsal embryonic disc.
+
+--- CHAPTER 4: THE NEURAL ZIPPER (NEURULATION & FIRST HEARTBEAT) ---
+
+[Medical Technical Narration]
+Chapter Four: The Neural Zipper. Entering Week Four, gastrulation has arranged the embryo into three primary germ layers: ectoderm, mesoderm, and endoderm. Guided by signals from the underlying notochord, the dorsal neural plate elevates into paired neural folds that fuse near the mid-spine and zipper bidirectionally toward head and tail to enclose the central nervous system. Simultaneously, twin endocardial tubes fuse into a primitive heart tube that ignites the first spontaneous embryonic heartbeat.
+
+[How to Play]
+In Stage One, position your cursor over the active glowing neural crest node along the dorsal midline. Wait for the oscillating fold pair to converge gold, then press Spacebar or Click to zip it shut while dodging crossing purple misfold spores. Seal all ten nodes from center outward. In Stage Two, watch the countdown and wait as the golden pacemaker ring shrinks inward around the primitive heart tube. Press Spacebar or Click strictly when the golden ring enters the glowing green target band to lock six steady beats.
+
+[In-Game Callout: Neural Tube Sealed]
+Neural tube fully sealed. Prepare to match the shrinking golden pacemaker rings inside the green band to ignite the first heartbeat.
+
+[In-Game Callout: First Heartbeat Established]
+First embryonic heartbeat established. Primordial circulation is now flowing.
+
+[Chapter 4 Complete]
+The Neural Zipper complete. Preparing anatomical transition to the vascularized chorionic chamber.
+
+--- CHAPTER 5: LIVING ARCHITECTURE (ORGANOGENESIS & SOMITE SPINE) ---
+
+[Medical Technical Narration]
+Chapter Five: Living Architecture. Across Weeks Five and Six, rapid organogenesis builds the body blueprint. The forebrain divides into expanding cerebral hemispheres, optic vesicles fold into optic cups, the looping heart septates into four distinct chambers, hepatic liver cords launch blood cell production, limb buds sprout along the flanks, and twenty to thirty paired somites segment cranio-caudally along the dorsal spine to establish future vertebrae, ribs, and skeletal muscles.
+
+[How to Play]
+In Part One, guide your morphogen carrier to collect color-coded growth orbs and deliver each one to its matching organ primordium: brain vesicles, optic and otic buds, the four-chamber heart, and the limb and liver buds. Press Spacebar or Click to emit a protective shockwave that clears encroaching metabolic radicals. In Part Two, follow the golden notochord clock-wave sweeping down the curved dorsal spine. Press Spacebar or Click at the exact instant the golden wave passes through the active target somite pair until all eight spinal segments lock.
+
+[In-Game Callout: Brain Vesicles Formed]
+Cerebral brain vesicles fully established.
+
+[In-Game Callout: Optic and Otic Buds Formed]
+Optic cups and otic vesicles fully established.
+
+[In-Game Callout: Four-Chamber Heart Formed]
+Four-chambered cardiac architecture fully established.
+
+[In-Game Callout: Limb and Liver Buds Formed]
+Limb paddles and hepatic liver buds fully established. Transitioning to Part Two: dorsal somite segmentation.
+
+[In-Game Callout: Somite Spine Locked]
+Dorsal somite segmentation complete. Axial skeleton blueprint established.
+
+[Chapter 5 Complete]
+Living Architecture complete. Preparing anatomical transition to the amniotic sanctuary.
+
+--- CHAPTER 6: SCULPTING LIFE (APOPTOSIS & FETAL AWAKENING) ---
+
+[Medical Technical Narration]
+Chapter Six: Sculpting Life. During Weeks Seven and Eight, constructive programmed cell death, known as apoptosis, dissolves the interdigital webbing inside the flattened hand and foot plates to separate ten distinct fingers and ten distinct toes while preserving every pearl-white cartilage ray. The embryonic tail regresses cleanly into the coccyx, eyelid folds arch across the cornea, and the four-chambered heart completes the fetal foramen ovale shunt, marking the transition into the fetal period.
+
+[How to Play]
+In Stage One, glide your sculpting reticle onto each glowing amber interdigital webbing cell between the finger rays and press Spacebar or Click to dissolve it. Never strike the white cartilage bone rays, and steer clear of drifting inflammatory spores. In Stage Two, wait for the countdown, then press Spacebar or Click each time the closing golden ring enters the green target band to harmonize six fetal heartbeats and awaken the fetal period.
+
+[In-Game Callout: Digits Sculpted]
+Fingers separated cleanly by programmed interdigital apoptosis. Prepare to synchronize six steady fetal heartbeats.
+
+================================================================================
+PART 3: ALL 56 DAILY LEVELS (DAY 1 THROUGH DAY 56)
+================================================================================
+
+--------------------------------------------------------------------------------
+WEEK 1 (DAYS 1 TO 7): OVULATION, FERTILIZATION, AND EARLY CLEAVAGE
+--------------------------------------------------------------------------------
+
+--- DAY 1: OVULATION AND CILIARY LAUNCH (Game: Ciliary Wave Rider) ---
+[Medical Technical Narration]
+Day One. Embryonic diameter: zero point one four millimeters. Inside the ovarian fimbriae, a mature secondary oocyte erupts from the Graafian follicle during ovulation. Microscopic hair-like cilia sweep rhythmically along the fallopian mucosa, generating gentle directional currents that guide the oocyte into the uterine tube.
+[How to Play]
+Ride the pulsing ciliary wave currents up and down the channel using mouse or movement keys. Catch glowing golden ATP orbs to build momentum and stay centered inside the smooth flow lanes.
+[In-Game Callouts]
+Mid-Stage: Ciliary current accelerating. Hold your line along the mucosal crests.
+Complete: Day One complete. Ovulation launch successful.
+
+--- DAY 2: CERVICAL MUCUS GAUNTLET (Game: Viscous Shearing Dash) ---
+[Medical Technical Narration]
+Day Two. Location: Cervical Channel. During the fertile window, estrogen reorganizes cervical mucus into hydrated glycoprotein channels. Only capacitated swimmers exhibiting hyperactivated flagellar whip motion can shear cleanly through dense mucus filaments.
+[How to Play]
+Watch the viscous mucus curtains stretch across your path. Tap Spacebar or Click right before contact to trigger a timed Flagellar Surge that slices cleanly through the barrier without losing speed.
+[In-Game Callouts]
+Mid-Stage: Mucus viscosity rising. Time each flagellar burst tightly.
+Complete: Day Two complete. Cervical mucus gauntlet cleared.
+
+--- DAY 3: MACROPHAGE IMMUNE PATROL (Game: Stealth Drift Evasion) ---
+[Medical Technical Narration]
+Day Three. Location: Fallopian Isthmus. Maternal immune macrophages actively patrol the reproductive mucosa, phagocytosing slower or damaged cells. This biological filter selects only the most resilient swimmers for passage toward the ampulla.
+[How to Play]
+Weave carefully around the sweeping detection rings of patrolling purple macrophages. Pause inside calm mucosal shadows as patrols pass, and rescue companion swimmers to restore cellular integrity.
+[In-Game Callouts]
+Mid-Stage: Dense immune patrol detected ahead. Stay clear of lunge cones.
+Complete: Day Three complete. Immune perimeter bypassed safely.
+
+--- DAY 4: IZUMO1-JUNO RECEPTOR LOCK (Game: Orbital Lock-and-Key) ---
+[Medical Technical Narration]
+Day Four. Location: Fallopian Ampulla. Fertilization begins with a species-specific molecular handshake. The sperm transmembrane protein IZUMO1 locks exclusively into complementary JUNO folate-like receptors embedded across the oocyte plasma membrane.
+[How to Play]
+Orbit the golden oocyte smoothly with your mouse or left and right keys. Press Spacebar or Click whenever your swimmer aligns squarely over an unlocked golden JUNO arc, and adapt quickly when oocyte spin reverses.
+[In-Game Callouts]
+Mid-Stage: Half of the JUNO receptors locked. Oocyte rotation reversing.
+Complete: Day Four complete. Molecular IZUMO1-JUNO binding achieved.
+
+--- DAY 5: CORTICAL ZONA HARDENING (Game: Precision Arc Deflector) ---
+[Medical Technical Narration]
+Day Five. Stage: Diploid Zygote. Within seconds of membrane fusion, intracellular calcium waves trigger cortical granule exocytosis. Enzymes cleave zona pellucida glycoproteins into an impenetrable crystalline shield, preventing fatal polyspermy.
+[How to Play]
+Aim your compact narrow Zona Shield around the fertilizing egg. Press Spacebar or Click right as rival swimmers close in to deflect them outward until the crystalline barrier reaches one hundred percent.
+[In-Game Callouts]
+Mid-Stage: Zona barrier half crystallized. Rival wave intensifying from all angles.
+Complete: Day Five complete. Polyspermy blocked and diploid genome secured.
+
+--- DAY 6: FIRST MITOTIC CLEAVAGE (Game: Mitotic Spindle Slicer) ---
+[Medical Technical Narration]
+Day Six. Stage: Two-Cell Embryo, zero point one five millimeters. Roughly twenty-four to thirty hours after fertilization, the diploid zygote duplicates its chromosomes, aligns them along the metaphase plate, and undergoes its first mitotic cleavage into two equal blastomeres.
+[How to Play]
+Align the glowing mitotic spindle fiber straight along the equatorial plane, then swipe or click cleanly across the midline to divide sister chromatids symmetrically into two healthy daughter cells.
+[In-Game Callouts]
+Mid-Stage: Chromosomes aligned at metaphase. Slice evenly down the equator.
+Complete: Day Six complete. First mitotic cleavage formed two balanced blastomeres.
+
+--- DAY 7: BLASTOCYST HATCHING AND ADHESION (Game: Zona Breakout Pinball) ---
+[Medical Technical Narration]
+Day Seven. Stage: Early Blastocyst, zero point one eight millimeters. Inside the uterine cavity, dividing cells compact into a morula, pump fluid into a central blastocoel cavity, and secrete lysin enzymes to hatch free from the surrounding zona pellucida.
+[How to Play]
+Launch and rebound golden enzyme sparks off your deflector paddle into glowing fissure cracks along the outer zona shell. Break open every fissure to hatch the blastocyst cleanly.
+[In-Game Callouts]
+Mid-Stage: Zona pellucida thinning. Target the glowing fissure seams.
+Complete: Day Seven complete. Week One achieved as the blastocyst hatches into the uterus.
+
+--------------------------------------------------------------------------------
+WEEK 2 (DAYS 8 TO 14): IMPLANTATION, HCG BROADCAST, AND BILAMINAR DISC
+--------------------------------------------------------------------------------
+
+--- DAY 8: ENDOMETRIAL IMPLANTATION BEGINS (Game: Endometrial Burrow Digger) ---
+[Medical Technical Narration]
+Day Eight. Stage: Implanting Blastocyst, zero point two zero millimeters. Outer trophoblast cells adhere to the receptive endometrial epithelium and gently burrow into the nutrient-rich uterine stroma to establish maternal anchoring.
+[How to Play]
+Steer the leading trophoblast tip to carve gentle micro-tunnels toward warm pulsing uterine capillaries while steering around maternal sentinel cells.
+[In-Game Callouts]
+Mid-Stage: Decidual stroma entered. Guide your roots toward the nearest capillary bed.
+Complete: Day Eight complete. Endometrial implantation anchored.
+
+--- DAY 9: SYNCYTIOTROPHOBLAST EXPANSION (Game: Cellular Territory Painter) ---
+[Medical Technical Narration]
+Day Nine. Stage: Bilaminar Disc, zero point two two millimeters. Outer trophoblast cells fuse into a multinucleated syncytiotrophoblast layer that expands outward into the endometrium, secreting matrix enzymes and early pregnancy hormones.
+[How to Play]
+Trace closed loops around glowing nutrient pockets to expand your syncytiotrophoblast border. Complete each loop before patrolling endometrial enzymes cross your open trail.
+[In-Game Callouts]
+Mid-Stage: Syncytial front expanding rapidly. Close loops swiftly for bonus territory.
+Complete: Day Nine complete. Protective syncytiotrophoblast layer expanded.
+
+--- DAY 10: AMNIOTIC CAVITY FORMATION (Game: Fluid Dome Balancer) ---
+[Medical Technical Narration]
+Day Ten. Stage: Bilaminar Disc, zero point two five millimeters. Above the columnar epiblast layer, small clefts merge into a fluid-filled amniotic cavity that will cushion and protect the developing embryo throughout gestation.
+[How to Play]
+Tap gently to infuse balanced fluid droplets into the rising amniotic dome. Keep internal pressure strictly inside the green equilibrium zone without over-inflating or letting the dome collapse.
+[In-Game Callouts]
+Mid-Stage: Amniotic pressure fluctuating. Maintain steady rhythm inside the equilibrium band.
+Complete: Day Ten complete. Protective amniotic cavity established.
+
+--- DAY 11: LACUNAR CAPILLARY NETWORKS (Game: Capillary Pipe-Connect) ---
+[Medical Technical Narration]
+Day Eleven. Location: Chorionic Lacunae, zero point three zero millimeters. Tiny fluid-filled spaces called lacunae appear within the syncytiotrophoblast and merge with dilated maternal sinusoids, initiating early uteroplacental circulation.
+[How to Play]
+Click or rotate hexagonal vascular tiles to connect maternal sinusoids to the embryonic chorionic lacunae in one unbroken oxygenated flow loop before pressure falls.
+[In-Game Callouts]
+Mid-Stage: Primary sinusoids linked. Complete the return capillary circuit.
+Complete: Day Eleven complete. Primordial uteroplacental blood flow active.
+
+--- DAY 12: RISING HCG BIOMARKER SURGE (Game: Endocrine Signal Cannon) ---
+[Medical Technical Narration]
+Day Twelve. Stage: Implanted Embryo, zero point three five millimeters. Syncytiotrophoblast cells surge secretion of human chorionic gonadotropin into maternal circulation, rescuing the ovarian corpus luteum so progesterone continues protecting the uterine lining.
+[How to Play]
+Track the shifting golden Corpus Luteum with your aim and press Spacebar or Click to fire emerald hCG pulses through rotating violet barrier spores while dodging falling decay spores.
+[In-Game Callouts]
+Mid-Stage: Serum hCG climbing steadily. Break through the barrier spores.
+Complete: Day Twelve complete. Corpus luteum sustained by rising hCG.
+
+--- DAY 13: PRIMARY CHORIONIC VILLI (Game: Villi Canopy Defense) ---
+[Medical Technical Narration]
+Day Thirteen. Location: Chorionic Plate, zero point four zero millimeters. Finger-like columns of cytotrophoblast cells push outward into the syncytiotrophoblast, forming primary chorionic villi that dramatically increase surface area for oxygen and nutrient exchange.
+[How to Play]
+Sprout and extend branching chorionic villi fronds along the chorionic plate to intercept drifting oxygen and glucose orbs before they float past the maternal blood space.
+[In-Game Callouts]
+Mid-Stage: Nutrient wave arriving. Expand secondary villi tips for full capture.
+Complete: Day Thirteen complete. Primary chorionic villi canopy flourishing.
+
+--- DAY 14: PROCHORDAL PLATE AXIS (Game: Polarity Compass Lock) ---
+[Medical Technical Narration]
+Day Fourteen. Stage: Early Gastrula, zero point four five millimeters. A localized thickening of hypoblast cells at the cranial rim forms the prechordal plate, establishing the embryo's permanent head-to-tail cranio-caudal body axis for the very first time.
+[How to Play]
+Rotate and pulse the magnetic signaling compass to align drifting cranial and caudal polarity markers cleanly along the central axis until the body compass locks.
+[In-Game Callouts]
+Mid-Stage: Cranial pole aligned. Stabilize the caudal signaling dipole.
+Complete: Day Fourteen complete. Week Two finished with the body axis locked.
+
+--------------------------------------------------------------------------------
+WEEK 3 (DAYS 15 TO 21): GASTRULATION, GERM LAYERS, AND NOTOCHORD
+--------------------------------------------------------------------------------
+
+--- DAY 15: PRIMITIVE STREAK EMERGENCE (Game: Gastrula Cell Herding) ---
+[Medical Technical Narration]
+Day Fifteen. Stage: Gastrula, zero point five zero millimeters. A faint midline furrow called the primitive streak appears on the dorsal epiblast, acting as the master gateway through which migrating cells ingress to construct the body's internal layers.
+[How to Play]
+Sweep your chemotactic beacon smoothly around migrating epiblast cell clusters to herd them cleanly down into the glowing midline primitive groove.
+[In-Game Callouts]
+Mid-Stage: Cell ingress accelerating. Keep the stream moving smoothly toward the primitive node.
+Complete: Day Fifteen complete. Primitive streak migration established.
+
+--- DAY 16: ECTODERM, MESODERM, AND ENDODERM (Game: Trilaminar Layer Sorter) ---
+[Medical Technical Narration]
+Day Sixteen. Stage: Trilaminar Disc, zero point six five millimeters. Gastrulation transforms the flat bilaminar disc into three specialized germ layers: ectoderm for brain and skin, mesoderm for heart, bone, and muscle, and endoderm for lungs and digestive organs.
+[How to Play]
+Route each incoming color-coded stem cell swiftly into its matching germ layer lane: cyan for ectoderm, crimson for mesoderm, and amber for endoderm before the conveyor speeds up.
+[In-Game Callouts]
+Mid-Stage: Differentiation accelerating. Keep all three germ strata pure.
+Complete: Day Sixteen complete. Trilaminar embryonic disc established.
+
+--- DAY 17: NOTOCHORD SIGNALING ROD (Game: Sonic Hedgehog Beam Relay) ---
+[Medical Technical Narration]
+Day Seventeen. Location: Axial Mesoderm, zero point eight five millimeters. Mesenchymal cells condense beneath the dorsal midline into the flexible notochord rod, releasing sonic hedgehog morphogen gradients that instruct overlying ectoderm to become neural tissue.
+[How to Play]
+Rotate cellular relay prisms along the dorsal axis so the golden sonic hedgehog signaling beam bounces cleanly into every dormant neural receptor node.
+[In-Game Callouts]
+Mid-Stage: Axial beam halfway down the disc. Align the cranial relay prism.
+Complete: Day Seventeen complete. Notochord neural induction active.
+
+--- DAY 18: NEURAL PLATE THICKENING (Game: Molecular Matrix Stacker) ---
+[Medical Technical Narration]
+Day Eighteen. Stage: Early Neurula, one point one millimeters. Induced by the notochord below, dorsal ectoderm elongates into tall columnar neuroepithelial cells, thickening into the slipper-shaped neural plate that will build the brain and spinal cord.
+[How to Play]
+Move and rotate falling molecular nucleotide and cytoskeletal complexes to lock complete horizontal strands across the chamber, thickening the neural plate without overflowing the matrix.
+[In-Game Callouts]
+Mid-Stage: Neuroepithelial matrix strengthening. Lock two more complete strands.
+Complete: Day Eighteen complete. Neural plate fully thickened.
+
+--- DAY 19: NEURAL GROOVE AND FOLDING (Game: Bio-Origami Fold Guide) ---
+[Medical Technical Narration]
+Day Nineteen. Stage: Neurula, one point four millimeters. Lateral edges of the neural plate rise upward as paired neural folds flanking a central neural groove, bending symmetrically inward toward the dorsal midline.
+[How to Play]
+Guide left and right fold creases inward in balanced alternating beats so both neural ridges curl evenly over the central groove without tearing the hinge points.
+[In-Game Callouts]
+Mid-Stage: Neural groove deepening smoothly. Maintain symmetric fold tension.
+Complete: Day Nineteen complete. Neural folds poised for midline fusion.
+
+--- DAY 20: FIRST SOMITE PAIRS APPEAR (Game: Segmentation Clock Metronome) ---
+[Medical Technical Narration]
+Day Twenty. Stage: Early Somite Embryo, one point eight millimeters. Along both sides of the notochord, paraxial mesoderm buds into rhythmic paired blocks called somites, governed by an oscillatory molecular segmentation clock that sets the pattern of the spine.
+[How to Play]
+Watch the golden segmentation clock-wave travel down the dorsal midline. Press Spacebar or Click right as the wave sweeps across each glowing target somite pair to lock it cleanly.
+[In-Game Callouts]
+Mid-Stage: First axial pairs segmented. Keep time with the clock-wave.
+Complete: Day Twenty complete. Initial somite pairs budded cleanly.
+
+--- DAY 21: ANGIOGENIC BLOOD ISLANDS (Game: Vascular Constellation Link) ---
+[Medical Technical Narration]
+Day Twenty-One. Location: Cardiogenic Crescent, two point one millimeters. Mesodermal angioblasts cluster into glowing blood islands that hollow out and link together into primitive capillaries while twin endocardial heart tubes merge along the ventral midline.
+[How to Play]
+Trace glowing vascular paths from blood island to blood island to link the entire primitive circulatory constellation into one closed loop without crossing hypoxic dead zones.
+[In-Game Callouts]
+Mid-Stage: Ventral endocardial tubes connecting. Seal the final vascular arc.
+Complete: Day Twenty-One complete. Week Three finished with primordial vessels joined.
+
+--------------------------------------------------------------------------------
+WEEK 4 (DAYS 22 TO 28): FIRST HEARTBEAT, NEURAL CLOSURE, AND LIMB PRIMORDIA
+--------------------------------------------------------------------------------
+
+--- DAY 22: THE FIRST HEARTBEAT (Game: Pacemaker Pulse Sync) ---
+[Medical Technical Narration]
+Day Twenty-Two. Carnegie Stage Ten, two point five millimeters. Specialized cardiac pacemaker cells fire their first spontaneous electrical depolarization, igniting the rhythmic contraction of the primitive heart tube that will beat continuously for a lifetime.
+[How to Play]
+Watch the golden pacemaker ring shrink smoothly toward the glowing green target band around the heart tube. Press Spacebar or Click right inside the green band to synchronize five inaugural heartbeats.
+[In-Game Callouts]
+Mid-Stage: Cardiac pacemaker stabilizing. Hold steady on the green rhythm ring.
+Complete: Day Twenty-Two complete. The first human heartbeat is alive.
+
+--- DAY 23: MID-SPINE NEURAL ZIPPER (Game: Bidirectional Dorsal Zipper) ---
+[Medical Technical Narration]
+Day Twenty-Three. Location: Dorsal Neural Crest, two point eight millimeters. The elevated neural folds make first contact near the mid-cervical spine and zipper shut bidirectionally toward the cranial brain and caudal tail regions.
+[How to Play]
+Aim at the active glowing dorsal crest node. Wait for the oscillating left and right folds to meet in gold, then press Spacebar or Click to zip each node shut while dodging purple misfold spores.
+[In-Game Callouts]
+Mid-Stage: Mid-spine fused. Continue zipping outward toward both poles.
+Complete: Day Twenty-Three complete. Bidirectional neural zipper advancing smoothly.
+
+--- DAY 24: ANTERIOR NEUROPORE CLOSURE (Game: Cranial Dome Seal) ---
+[Medical Technical Narration]
+Day Twenty-Four. Carnegie Stage Eleven, three point two millimeters. The cranial opening of the neural tube, known as the anterior neuropore, draws completely closed, sealing the fluid-filled ventricular chamber that drives rapid forebrain expansion.
+[How to Play]
+Hold and release in clean rhythmic pulls to draw all six converging cranial iris petals together simultaneously before cerebrospinal fluid pressure escapes through the gap.
+[In-Game Callouts]
+Mid-Stage: Cranial rim converging. Lock the final center seam cleanly.
+Complete: Day Twenty-Four complete. Anterior neuropore sealed tight.
+
+--- DAY 25: CARDIAC LOOPING BEGINS (Game: S-Loop Tube Sculptor) ---
+[Medical Technical Narration]
+Day Twenty-Five. Location: Pericardial Cavity, three point five millimeters. Growing faster than the surrounding pericardial space, the straight beating heart tube bends rightward and folds into an S-shaped cardiac loop, positioning the future atria above the ventricles.
+[How to Play]
+Drag control anchors along the pulsing cardiac tube to bend it smoothly along the glowing S-loop guide curve without pinching or kinking blood flow.
+[In-Game Callouts]
+Mid-Stage: Ventricular bend aligned. Tuck the atrial inflow curve upward.
+Complete: Day Twenty-Five complete. Cardiac S-loop anatomy positioned.
+
+--- DAY 26: POSTERIOR NEUROPORE SEALS (Game: Spinal Tap Cascade) ---
+[Medical Technical Narration]
+Day Twenty-Six. Carnegie Stage Twelve, four point zero millimeters. Two days after cranial closure, the caudal posterior neuropore zips completely shut, finishing the enclosed tubular blueprint of the entire central nervous system.
+[How to Play]
+Tap matching keys or click target lanes as descending caudal neural signals cross the lower strike bar to seal every remaining spinal segment down to the base.
+[In-Game Callouts]
+Mid-Stage: Lumbar segments sealed. Lock the final sacral closure beats.
+Complete: Day Twenty-Six complete. Central nervous system tube completely closed.
+
+--- DAY 27: UPPER LIMB BUDS EMERGE (Game: Morphogen Courier Flight) ---
+[Medical Technical Narration]
+Day Twenty-Seven. Stage: C-Shaped Embryo, four point five millimeters. Activated by lateral mesoderm signaling gradients, paired paddle-like upper limb buds emerge along the thoracic flank while optic vesicles bulge outward from the forebrain.
+[How to Play]
+Fly your morphogen carrier across the embryonic chamber, collecting colored growth-factor orbs and delivering each to its matching limb and organ bud while pulsing away metabolic radicals.
+[In-Game Callouts]
+Mid-Stage: Upper limb apical ridge glowing. Deliver the final morphogen set.
+Complete: Day Twenty-Seven complete. Upper limb primordia established.
+
+--- DAY 28: OTIC AND OPTIC VESICLES (Game: Twin Cup Echo-Match) ---
+[Medical Technical Narration]
+Day Twenty-Eight. Week Four Complete, five point zero millimeters. Paired otic pits sink beneath the surface to initiate inner-ear formation while optic vesicles indent into double-walled optic cups as the embryo curls into its classic C-shape.
+[How to Play]
+Control mirrored left and right sensory cursors simultaneously. Align both cursors inside the glowing symmetric optic and otic rings and press Spacebar or Click in unison.
+[In-Game Callouts]
+Mid-Stage: Optic cups mirrored cleanly. Now align the paired otic inner-ear pits.
+Complete: Day Twenty-Eight complete. Week Four finished with twin sensory cups formed.
+
+--------------------------------------------------------------------------------
+WEEK 5 (DAYS 29 TO 35): RAPID ORGANOGENESIS AND SOMITE SEGMENTATION
+--------------------------------------------------------------------------------
+
+--- DAY 29: CEREBRAL HEMISPHERES EXPAND (Game: Twin-Lobe Inflation Match) ---
+[Medical Technical Narration]
+Day Twenty-Nine. Location: Prosencephalon, five point eight millimeters. The anterior forebrain divides into paired telencephalic vesicles that expand rapidly upward and backward to form the left and right cerebral hemispheres.
+[How to Play]
+Alternate clean left and right rhythmic pulses to expand both cerebral vesicles evenly together, keeping both hemispheres balanced inside the green symmetry bar.
+[In-Game Callouts]
+Mid-Stage: Telencephalic lobes expanding swiftly. Keep left and right growth balanced.
+Complete: Day Twenty-Nine complete. Paired cerebral hemispheres expanded.
+
+--- DAY 30: LOWER LIMB BUDS APPEAR (Game: FGF Gradient Slingshot) ---
+[Medical Technical Narration]
+Day Thirty. Carnegie Stage Fourteen, six point five millimeters. Guided by fibroblast growth factor gradients along the caudal flank, paired lower limb buds emerge just behind the developing upper arms.
+[How to Play]
+Pull back and aim the elastic morphogen launcher to arc fibroblast growth packets smoothly past drifting obstacles straight into the glowing caudal limb pockets.
+[In-Game Callouts]
+Mid-Stage: Left hindlimb pocket primed. Launch the final growth arc into the right flank.
+Complete: Day Thirty complete. Lower limb buds initiated.
+
+--- DAY 31: LENS PLACODES INVAGINATE (Game: Optic Focus Aperture) ---
+[Medical Technical Narration]
+Day Thirty-One. Location: Optic Cups, seven point two millimeters. Surface ectoderm directly overlying each optic cup thickens into a lens placode, folds inward into a hollow lens vesicle, and begins crystallizing into the transparent eye lens.
+[How to Play]
+Rotate the nested crystalline aperture rings smoothly until incoming golden light rays converge into a razor-sharp focal point at the center of the developing retina.
+[In-Game Callouts]
+Mid-Stage: Outer ring calibrated. Fine-tune the inner lens vesicle to lock focus.
+Complete: Day Thirty-One complete. Crystalline ocular lens centered.
+
+--- DAY 32: PRIMARY BRONCHIAL LUNG BUDS (Game: Fractal Tree Sprouter) ---
+[Medical Technical Narration]
+Day Thirty-Two. Location: Thoracic Foregut, eight point zero millimeters. An outgrowth of the ventral foregut divides into left and right primary bronchial lung buds, branching symmetrically into the pleural spaces beside the beating heart.
+[How to Play]
+Press Spacebar or Click at each glowing bifurcation node to split growing bronchial branches symmetrically into the left and right lung chambers without colliding with the thoracic wall.
+[In-Game Callouts]
+Mid-Stage: Primary bronchi bifurcated. Sprout balanced lobar branches.
+Complete: Day Thirty-Two complete. Primary bronchial lung tree branched.
+
+--- DAY 33: HEPATIC LIVER CORD GROWTH (Game: Erythrocyte Forge Triage) ---
+[Medical Technical Narration]
+Day Thirty-Three. Carnegie Stage Fifteen, eight point eight millimeters. The embryonic liver expands dramatically within the ventral trunk, forming branching hepatic cords that take over primary red blood cell production for the growing circulation.
+[How to Play]
+Click and route incoming iron and heme nutrient droplets swiftly into open hepatic forge channels to synthesize and release waves of oxygen-carrying fetal red blood cells.
+[In-Game Callouts]
+Mid-Stage: Hematopoiesis surging. Keep the hepatic channels clear and flowing.
+Complete: Day Thirty-Three complete. Embryonic liver blood production active.
+
+--- DAY 34: HAND PLATES FLATTEN (Game: Paddle Press Sculptor) ---
+[Medical Technical Narration]
+Day Thirty-Four. Location: Distal Forelimb, nine point five millimeters. At the distal ends of the lengthening upper limb buds, mesenchymal tissue flattens outward into broad circular hand plates containing the earliest blueprint of the palm and fingers.
+[How to Play]
+Apply steady, controlled presses with Spacebar or Click to compress uneven mesenchymal mounds into smooth, symmetrical flattened hand paddles without exceeding tissue tension limits.
+[In-Game Callouts]
+Mid-Stage: Distal rim smoothing evenly. Complete the symmetrical paddle contour.
+Complete: Day Thirty-Four complete. Flattened embryonic hand plates sculpted.
+
+--- DAY 35: THIRTY SOMITE PAIRS ESTABLISHED (Game: Spine Chain Collector) ---
+[Medical Technical Narration]
+Day Thirty-Five. Week Five Complete, ten point two millimeters. More than thirty paired somites now line the dorsal embryonic axis, differentiating into sclerotome for vertebrae and ribs, myotome for skeletal muscle, and dermatome for dorsal skin.
+[How to Play]
+Steer the growing dorsal notochord leader to collect glowing paraxial mesoderm blocks and extend your segmented somite chain cleanly along the spinal arena without colliding with your own trail.
+[In-Game Callouts]
+Mid-Stage: Twenty somite segments linked. Gather the remaining caudal blocks.
+Complete: Day Thirty-Five complete. Week Five finished with thirty somite pairs established.
+
+--------------------------------------------------------------------------------
+WEEK 6 (DAYS 36 TO 42): FOUR-CHAMBER HEART, FACIAL ARCHES, AND DIGITAL RAYS
+--------------------------------------------------------------------------------
+
+--- DAY 36: CARDIAC SEPTA DIVIDE CHAMBERS (Game: Four-Valve Flow Controller) ---
+[Medical Technical Narration]
+Day Thirty-Six. Stage: Four-Chamber Heart, eleven point two millimeters. Endocardial cushions fuse at the cardiac center while interatrial and interventricular muscular septa grow to divide the looping heart into four distinct pumping chambers.
+[How to Play]
+Open and close the atrial and ventricular septal gates in crisp alternating timing so oxygenated blood flows smoothly forward through all four chambers with zero backflow.
+[In-Game Callouts]
+Mid-Stage: Heart rate climbing. Keep atrial inflow and ventricular outflow cleanly synchronized.
+Complete: Day Thirty-Six complete. Four-chambered cardiac septation locked.
+
+--- DAY 37: RETINAL PIGMENT APPEARS (Game: Melanin Mosaic Flood-Fill) ---
+[Medical Technical Narration]
+Day Thirty-Seven. Carnegie Stage Sixteen, twelve point zero millimeters. Dark melanin granules accumulate across the outer pigmented retinal epithelium, absorbing stray light and making the developing eyes visibly prominent on the embryonic face.
+[How to Play]
+Select adjacent pigment clusters to flood-fill protective melanin evenly across every tile of the outer retinal dome within the target move budget.
+[In-Game Callouts]
+Mid-Stage: Outer optic dome half pigmented. Seal the remaining bright sectors.
+Complete: Day Thirty-Seven complete. Retinal pigment epithelium established.
+
+--- DAY 38: EXTERNAL EAR HILLOCKS (Game: Six-Hillock Tangram Fit) ---
+[Medical Technical Narration]
+Day Thirty-Eight. Location: Pharyngeal Arches, thirteen point zero millimeters. Six small mesenchymal swellings called auricular hillocks arise along the first and second pharyngeal arches, migrating and fusing to sculpt the intricate folds of the external ear.
+[How to Play]
+Drag and rotate all six glowing auricular hillock pieces into their matching anatomical sockets around the auditory cleft to form the complete outer auricle.
+[In-Game Callouts]
+Mid-Stage: Three hillocks seated. Rotate and snap the remaining outer rim pieces.
+Complete: Day Thirty-Eight complete. External ear architecture assembled.
+
+--- DAY 39: NASAL PITS AND UPPER LIP FUSION (Game: Facial Arch Bridge-Merge) ---
+[Medical Technical Narration]
+Day Thirty-Nine. Carnegie Stage Seventeen, fourteen point zero millimeters. Paired medial nasal prominences and lateral maxillary prominences migrate steadily toward the midline, merging seamlessly to form the philtrum and continuous upper lip.
+[How to Play]
+Time your Spacebar or Click lock right as the moving left and right maxillary bridges align flush against the central nasal philtrum seam.
+[In-Game Callouts]
+Mid-Stage: Nasal pits centered. Lock the bilateral maxillary fusion seam cleanly.
+Complete: Day Thirty-Nine complete. Upper lip and nasal bridge seamlessly fused.
+
+--- DAY 40: FIRST REFLEXIVE BRAINWAVES (Game: Synapse Chain Reaction) ---
+[Medical Technical Narration]
+Day Forty. Location: Brainstem and Cortex, fifteen point zero millimeters. Early synaptic junctions link brainstem interneurons with spinal motor pathways, firing the very first measurable bioelectric neural impulses and spontaneous reflex twitches.
+[How to Play]
+Position your neural trigger node to ignite a single brainstem action potential that cascades smoothly across every glowing motor synapse in one unbroken chain reaction.
+[In-Game Callouts]
+Mid-Stage: Action potential propagating cleanly across the spinal motor arcs.
+Complete: Day Forty complete. First reflexive neural circuitry active.
+
+--- DAY 41: DIGITAL RAYS CONDENSE (Game: Cartilage Ray Tracer) ---
+[Medical Technical Narration]
+Day Forty-One. Carnegie Stage Eighteen, sixteen point zero millimeters. Inside each flattened hand and foot plate, chondroblasts condense into five radiating columns of hyaline cartilage—the digital rays that form the structural skeleton of each finger and toe.
+[How to Play]
+Guide your steady sculpting cursor smoothly along each of the five radiating digital ray blueprints inside the hand plate without straying outside the chondrogenic guide lanes.
+[In-Game Callouts]
+Mid-Stage: Three cartilage rays condensed. Trace the remaining outer digits steadily.
+Complete: Day Forty-One complete. All five cartilaginous digital rays condensed.
+
+--- DAY 42: ELBOW AND WRIST FLEXION (Game: Joint Hinge Pendulum) ---
+[Medical Technical Narration]
+Day Forty-Two. Week Six Complete, seventeen point zero millimeters. Distinct shoulder, elbow, and wrist regions articulate along the growing upper limbs, bending gracefully inward so both tiny hands rest forward over the beating heart.
+[How to Play]
+Time your hinge pulses to flex the swinging elbow and wrist joints smoothly through each glowing target arc over the thoracic chest.
+[In-Game Callouts]
+Mid-Stage: Elbow hinge articulated. Sweep the wrist joint through the final arc.
+Complete: Day Forty-Two complete. Week Six finished with articulated forelimbs.
+
+--------------------------------------------------------------------------------
+WEEK 7 (DAYS 43 TO 49): INTERDIGITAL APOPTOSIS, OSSIFICATION, AND EYELIDS
+--------------------------------------------------------------------------------
+
+--- DAY 43: INTERDIGITAL NOTCHES FORM (Game: Apoptosis Precision Laser) ---
+[Medical Technical Narration]
+Day Forty-Three. Stage: Early Apoptosis, eighteen point two millimeters. Bone morphogenetic proteins activate constructive programmed cell death along the rim between digital rays, carving the first delicate interdigital notches that begin freeing each finger.
+[How to Play]
+Aim your apoptosis reticle precisely over each glowing amber webbing cell between the cartilage rays and press Spacebar or Click to dissolve it. Avoid touching the pearl-white bone rays and dodge drifting purple spores.
+[In-Game Callouts]
+Mid-Stage: Interdigital notches deepening. Keep your reticle strictly off the white bone rays.
+Complete: Day Forty-Three complete. Interdigital sculpting well underway.
+
+--- DAY 44: FIRST BONE OSSIFICATION (Game: Calcium Crystal Match-Three) ---
+[Medical Technical Narration]
+Day Forty-Four. Carnegie Stage Nineteen, nineteen point five millimeters. Primary ossification centers ignite inside the clavicles and mandible as osteoblasts deposit mineralized calcium hydroxyapatite crystals, transforming soft cartilage templates into true living bone.
+[How to Play]
+Swap and match clusters of three or more calcium and phosphate mineral crystals to mineralize and harden the clavicle and jawbone scaffold before time runs out.
+[In-Game Callouts]
+Mid-Stage: Clavicle scaffold hardening rapidly. Lock the final mandible mineral chains.
+Complete: Day Forty-Four complete. Primary bone ossification established.
+
+--- DAY 45: TRUNK STRAIGHTENS GRACEFULLY (Game: Posture Gravity Balancer) ---
+[Medical Technical Narration]
+Day Forty-Five. Stage: Axial Elongation, twenty point five millimeters. As the cervical neck elongates and the vertebral column strengthens, the tightly curled C-shaped embryonic trunk begins straightening gently into an upright anatomical posture.
+[How to Play]
+Counter-steer left and right against shifting amniotic fluid currents to hold the straightening spine steady inside the vertical balance marker until axial elongation locks.
+[In-Game Callouts]
+Mid-Stage: Cervical curve lifting smoothly. Hold center against the cross-current.
+Complete: Day Forty-Five complete. Embryonic trunk straightened gracefully.
+
+--- DAY 46: EYELID FOLDS ARCH OVER EYES (Game: Cornea Curtain Guard) ---
+[Medical Technical Narration]
+Day Forty-Six. Carnegie Stage Twenty, twenty-one point eight millimeters. Upper and lower dermal folds arch toward one another across the orbital rim, forming protective eyelids that shield the transparent developing cornea.
+[How to Play]
+Press Spacebar or Click at the right moment to glide the upper and lower eyelid curtains shut whenever drifting cellular debris approaches the delicate corneal surface.
+[In-Game Callouts]
+Mid-Stage: Cornea shielded cleanly. Debris drift increasing across the orbital rim.
+Complete: Day Forty-Six complete. Protective eyelid folds formed over both eyes.
+
+--- DAY 47: CORONARY VESSELS VASCULARIZE (Game: Myocardial Maze Runner) ---
+[Medical Technical Narration]
+Day Forty-Seven. Stage: Cardiac Maturation, twenty-three point zero millimeters. Fine epicardial coronary arteries branch outward across the thickening four-chambered myocardium, supplying rich oxygen to sustain over one hundred fifty heartbeats per minute.
+[How to Play]
+Steer the growing coronary vessel tip smoothly across the pulsing myocardial surface, navigating around dense tissue pockets to link every dark oxygen-starved heart zone.
+[In-Game Callouts]
+Mid-Stage: Left ventricular wall vascularized. Route the final branch across the apex.
+Complete: Day Forty-Seven complete. Coronary arterial network sustaining the heart.
+
+--- DAY 48: FOOT PLATE TOE RAYS SEPARATE (Game: Five-Gap Web Popper) ---
+[Medical Technical Narration]
+Day Forty-Eight. Carnegie Stage Twenty-One, twenty-four point two millimeters. Following the pattern of the hands, programmed interdigital apoptosis sweeps through the flattened lower foot paddles, carving five separate toes on each foot.
+[How to Play]
+Click or pulse rapidly on each glowing amber webbing cell popping up between the five cartilage toe rays before inflammatory stress spores spread across the foot plate.
+[In-Game Callouts]
+Mid-Stage: Outer toe gaps cleared. Dissolve the final inner webbing clusters cleanly.
+Complete: Day Forty-Eight complete. Distinct toe rays separated cleanly.
+
+--- DAY 49: EMBRYONIC TAIL REGRESSES (Game: Caudal Reabsorption Vortex) ---
+[Medical Technical Narration]
+Day Forty-Nine. Week Seven Complete, twenty-five point four millimeters. Constructive programmed cell reabsorption smoothly dismantles the temporary caudal embryonic tail, remodeling the lower vertebral segments into the human coccyx.
+[How to Play]
+Trace circular sweeping orbits with your cursor around retreating caudal cells to draw them gently back into the coccygeal reabsorption vortex without disturbing the lumbar spine.
+[In-Game Callouts]
+Mid-Stage: Caudal silhouette receding cleanly. Sweep in the remaining tail cells.
+Complete: Day Forty-Nine complete. Week Seven finished with tail regression complete.
+
+--------------------------------------------------------------------------------
+WEEK 8 (DAYS 50 TO 56): SEPARATED DIGITS AND FETAL PERIOD AWAKENING
+--------------------------------------------------------------------------------
+
+--- DAY 50: TEN DISTINCT FINGERS SCULPTED (Game: Ten-Digit Piano Etude) ---
+[Medical Technical Narration]
+Day Fifty. Carnegie Stage Twenty-Two, twenty-six point five millimeters. Interdigital webbing has dissolved completely across both hands, revealing ten freely separated fingers complete with distinct phalangeal joints and emerging nail beds.
+[How to Play]
+Watch each newly sculpted finger pad illuminate in musical sequence, then tap or click each glowing digit in order to flex all ten fingers cleanly through the harmonic arpeggio.
+[In-Game Callouts]
+Mid-Stage: Left hand digits articulated. Complete the five-finger cadence on the right hand.
+Complete: Day Fifty complete. Ten distinct fingers fully sculpted and mobile.
+
+--- DAY 51: CORTICAL BRAIN FOLDS DEEPEN (Game: Glial Ladder Climber) ---
+[Medical Technical Narration]
+Day Fifty-One. Stage: Neurogenesis, twenty-seven point four millimeters. Millions of newborn cortical neurons migrate radially outward along slender glial guide fibers, stacking into the organized six-layered architecture of the human cerebral cortex.
+[How to Play]
+Hop and climb vertically from one radial glial fiber to the next, dodging drifting synaptic eddies to guide each newborn neuron safely to its illuminated target cortical layer.
+[In-Game Callouts]
+Mid-Stage: Deep cortical layers populated. Ascend to the outer cortical plate.
+Complete: Day Fifty-One complete. Layered cerebral cortex architecture established.
+
+--- DAY 52: FORAMEN OVALE CIRCULATION (Game: Shunt Switchboard Express) ---
+[Medical Technical Narration]
+Day Fifty-Two. Stage: Fetal Shunt Ready, twenty-eight point two millimeters. Because fetal lungs do not yet breathe air, a specialized interatrial valve called the foramen ovale shunts oxygen-rich placental blood directly from the right atrium into the left atrium to nourish the growing brain.
+[How to Play]
+Flip the glowing foramen ovale shunt gate on time to route bright oxygenated blood packets directly into the systemic cerebral line while diverting venous packets toward the placental return.
+[In-Game Callouts]
+Mid-Stage: Systemic cerebral perfusion optimal. Flow speed increasing.
+Complete: Day Fifty-Two complete. Fetal foramen ovale circulation calibrated.
+
+--- DAY 53: SEMICIRCULAR BALANCE CANALS (Game: Three-Axis Gyroscope Labyrinth) ---
+[Medical Technical Narration]
+Day Fifty-Three. Stage: Inner Ear Complete, twenty-nine point zero millimeters. Deep within the temporal bone, three orthogonal semicircular canals finish sculpting along horizontal, superior, and posterior planes, grounding the future vestibular sense of balance and spatial motion.
+[How to Play]
+Tilt and steer the glowing endolymph fluid bubble smoothly through all three orthogonal balance rings to calibrate pitch, roll, and yaw inside the vestibular labyrinth.
+[In-Game Callouts]
+Mid-Stage: Two vestibular axes calibrated. Guide the fluid bubble through the final canal.
+Complete: Day Fifty-Three complete. Inner-ear vestibular equilibrium calibrated.
+
+--- DAY 54: SPONTANEOUS LIMB MOTION (Game: Amniotic Stretch Choreography) ---
+[Medical Technical Narration]
+Day Fifty-Four. Carnegie Stage Twenty-Three, twenty-nine point eight millimeters. Buoyed weightlessly within warm amniotic fluid, the embryo initiates coordinated neuromuscular stretches, gentle head turns, and delicate hand-to-face movements.
+[How to Play]
+Guide the floating limb tips smoothly into each illuminated golden choreography ring hovering in the amniotic chamber, holding steady for a beat as each stretch completes.
+[In-Game Callouts]
+Mid-Stage: Neuromuscular coordination fluid. Complete the final symmetric stretch arc.
+Complete: Day Fifty-Four complete. Coordinated spontaneous limb motion achieved.
+
+--- DAY 55: ALL ORGAN BLUEPRINTS COMPLETE (Game: Full-Body Systems Blitz) ---
+[Medical Technical Narration]
+Day Fifty-Five. Stage: End of Embryonic Period, thirty point five millimeters. Every major external anatomical feature and internal organ primordium—brain, heart, lungs, liver, kidneys, sensory organs, and limbs—is now established in miniature, poised for seven months of fetal growth.
+[How to Play]
+Stay sharp through a rapid five-part biological systems check: fire a neural synapse, match a cardiac beat, branch a lung pulse, release a hepatic red cell, and flex a sculpted hand back-to-back.
+[In-Game Callouts]
+Mid-Stage: Three organ systems verified green. Two final checks remaining.
+Complete: Day Fifty-Five complete. All embryonic organ blueprints verified active.
+
+--- DAY 56: DAY 56 — FETAL AWAKENING (Game: Symphony of Life Finale) ---
+[Medical Technical Narration]
+Day Fifty-Six. Stage: Entering the Fetal Period, thirty-one point zero millimeters. At the close of the eighth week, the fifty-six day embryonic odyssey reaches culmination. Heartbeat, neural waves, and coordinated movement unite in steady harmony as human life enters the fetal period.
+[How to Play]
+Wait for the opening golden countdown, then press Spacebar or Click each time the closing golden harmony ring enters the glowing green target band to unite seven final pulses of heartbeat, breath-wave, and cortical light.
+[In-Game Callouts]
+Mid-Stage: Harmonic resonance rising. Lock the final golden pulses to awaken the fetal period.
+Complete: Fetal awakening complete. All fifty-six days of the Genesis Odyssey are complete.
+
+================================================================================
+PART 4: NON-SPEECH GAME AND MEDICAL AUDIO CUES (AMBIENCE AND SOUND EFFECTS)
+================================================================================
+
+[Ambient Soundscapes]
+1. Main Embryonic Ambience: Warm, slow, muffled sub-aquatic acoustic hum reminiscent of amniotic fluid and distant maternal blood flow, ducking gently whenever medical narration speaks.
+2. Fallopian Channel Current: Soft, airy rhythmic whoosh matching undulating cilia hairs sweeping along mucosal walls.
+3. Fetal Heartbeat Pulse Bed: Deep, warm, double-beat low-frequency acoustic thump (lub-dub) calibrated around one hundred twenty to one hundred fifty beats per minute during cardiac and awakening stages.
+
+[Biological and Gameplay Sound Effects]
+1. Flagellar Surge: Crisp aquatic propulsion whoosh with a bright rising harmonic shimmer.
+2. ATP Energy Pickup: Clean crystalline water-droplet chime ascending in pitch with consecutive streak pickups.
+3. Companion Rescue: Warm two-note harmonic bloom confirming cellular integrity restored.
+4. Mucus Web Shatter: Soft silky snap followed by sparkling fluid dissipation.
+5. Macrophage Lunge Telegraph: Low organic warning thrum rising right before an immune lunge.
+6. IZUMO1-JUNO Receptor Lock: Satisfying metallic-organic magnetic snap paired with an ascending golden chord.
+7. Zona Shield Deflect: Crisp resonant crystalline ring bouncing a rival swimmer away.
+8. Molecular Piece Rotate: Subtle tactile crystalline click.
+9. Molecular Strand Clear: Lush four-note harmonic swell celebrating a locked biological polymer strand.
+10. Mitotic Cell Cleavage: Dual watery pop expanding smoothly outward into two resonant tones.
+11. hCG Hormone Launch: Bright emerald sonar ping arcing across the capillary field.
+12. Neural Fold Zip: Crisp ascending zipper-chime locking a dorsal neural crest node shut.
+13. Pacemaker Heartbeat Sync: Warm deep lub-dub bass pulse layered with a golden harmonic confirmation tone on accurate hits.
+14. Morphogen Delivery: Soft glowing harp-like arpeggio confirming organ primordium nourishment.
+15. Radical Shockwave Pulse: Expanding bass-to-shimmer concentric acoustic wave clearing metabolic stressors.
+16. Somite Clock-Wave Alignment: Crisp resonant metronome bell locking a vertebral segment along the spine.
+17. Apoptosis Sculpt Dissolve: Delicate glassy sparkle as an amber webbing cell dissolves cleanly.
+18. Cellular Integrity Damage: Muffled low warning thud with brief downward dissonance.
+19. Chapter or Day Clear: Warm ascending four-note celebratory orchestral swell.
+20. Odyssey Victory Finale: Radiant three-chord harmonic crescendo fading gently into calm amniotic pulse.

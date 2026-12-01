@@ -41,8 +41,8 @@ export const CHAPTERS: Record<ChapterId, ChapterMeta> = {
     shortTag: 'CH 2 · DAY 1',
     timelineLabel: 'Fertilization & Zona Reaction',
     title: 'Molecular Fusion',
-    subtitle: 'Align IZUMO1 with four rotating JUNO receptors, then defend the hardening zona barrier.',
-    objective: 'Dock onto 4 rotating golden JUNO arcs · Deflect rivals during Zona Seal',
+    subtitle: 'Align IZUMO1 with eight rotating JUNO receptors, then deflect rivals with a tight precision zona shield.',
+    objective: 'Dock onto 8 rotating golden JUNO arcs · Deflect rivals with precision Zona Shield',
     controlHint: 'A/D or Mouse Orbit · Space / Click Receptor Lock & Shield Pulse',
     scienceSummary:
       'Sperm IZUMO1 surface proteins bind specifically to egg JUNO receptors to unite genetic helices, instantly triggering the crystalline zona reaction that blocks polyspermy.',

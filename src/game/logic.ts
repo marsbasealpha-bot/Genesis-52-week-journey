@@ -20,6 +20,78 @@ import type {
   SoundEvent,
   WebCell,
 } from './types';
+import {
+  createWeek1GameState,
+  getWeek1Energy,
+  getWeek1Objective,
+  getWeek1PhaseLabel,
+  getWeek1Progress,
+  isWeek1BespokeMode,
+  stepWeek1Game,
+} from './week1Games';
+import {
+  createWeek2GameState,
+  getWeek2Energy,
+  getWeek2Objective,
+  getWeek2PhaseLabel,
+  getWeek2Progress,
+  isWeek2BespokeMode,
+  stepWeek2Game,
+} from './week2Games';
+import {
+  createWeek3GameState,
+  getWeek3Energy,
+  getWeek3Objective,
+  getWeek3PhaseLabel,
+  getWeek3Progress,
+  isWeek3BespokeMode,
+  stepWeek3Game,
+} from './week3Games';
+import {
+  createWeek4GameState,
+  getWeek4Energy,
+  getWeek4Objective,
+  getWeek4PhaseLabel,
+  getWeek4Progress,
+  isWeek4BespokeMode,
+  stepWeek4Game,
+} from './week4Games';
+import {
+  createWeek5GameState,
+  getWeek5Energy,
+  getWeek5Objective,
+  getWeek5PhaseLabel,
+  getWeek5Progress,
+  isWeek5BespokeMode,
+  stepWeek5Game,
+} from './week5Games';
+import {
+  createWeek6GameState,
+  getWeek6Energy,
+  getWeek6Objective,
+  getWeek6PhaseLabel,
+  getWeek6Progress,
+  isWeek6BespokeMode,
+  stepWeek6Game,
+} from './week6Games';
+import {
+  createWeek7GameState,
+  getWeek7Energy,
+  getWeek7Objective,
+  getWeek7PhaseLabel,
+  getWeek7Progress,
+  isWeek7BespokeMode,
+  stepWeek7Game,
+} from './week7Games';
+import {
+  createWeek8GameState,
+  getWeek8Energy,
+  getWeek8Objective,
+  getWeek8PhaseLabel,
+  getWeek8Progress,
+  isWeek8BespokeMode,
+  stepWeek8Game,
+} from './week8Games';
 
 export interface StepOutput {
   sounds: SoundEvent[];
@@ -31,6 +103,7 @@ export interface StepOutput {
 
 export const MAX_INTEGRITY = 3;
 export const OPENING_GRACE_SECONDS = 1.1; // brisk start while surviving the opening second without input
+export const CH2_SHIELD_HALF_ARC = 0.34; // compact precision Zona Shield half-angle (~39 deg total width)
 
 // Chapter 3 Molecular Tetris board constants
 export const CH3_COLS = 8;
@@ -264,12 +337,13 @@ function createCh1State(): Chapter1State {
 }
 
 function createCh2State(): Chapter2State {
+  const junoAngles = [0.15, 0.94, 1.72, 2.51, -2.99, -2.2, -1.42, -0.63]; // 8 rotating JUNO receptors for a longer Stage 1
   return {
     phase: 'docking',
     playerAngle: Math.PI,
     playerRadius: 235,
-    junoAngles: [0.3, 1.85, -2.15, -0.95], // 4 rotating JUNO receptors for tighter challenge
-    junoLocked: [false, false, false, false],
+    junoAngles,
+    junoLocked: junoAngles.map(() => false),
     locksCompleted: 0,
     oocyteRotation: 0,
     dockCooldown: 0,
@@ -525,6 +599,14 @@ export function createInitialSimulation(
     pendingNarration: null,
     nextEntityId: 500,
     titleTime: 0,
+    week1: null,
+    week2: null,
+    week3: null,
+    week4: null,
+    week5: null,
+    week6: null,
+    week7: null,
+    week8: null,
     ch1: createCh1State(),
     ch2: createCh2State(),
     ch3: createCh3State(),
@@ -540,6 +622,14 @@ export function prepareChapterTransition(state: SimulationState, chapterId: Chap
   state.chapterId = chapterId;
   state.activeDayNumber = null;
   state.daySpeedScale = 1;
+  state.week1 = null;
+  state.week2 = null;
+  state.week3 = null;
+  state.week4 = null;
+  state.week5 = null;
+  state.week6 = null;
+  state.week7 = null;
+  state.week8 = null;
   if (!preserveScore) {
     state.score = 0;
     state.elapsedSeconds = 0;
@@ -574,12 +664,108 @@ export function prepareDayTransition(state: SimulationState, dayNumber: number, 
 function applyDayMissionConfig(state: SimulationState, dayNumber: number): void {
   const day = getOdysseyDay(dayNumber);
   const m = day.mission;
+  if (isWeek1BespokeMode(m.mode)) {
+    state.week1 = createWeek1GameState(m.mode, m.targetValue);
+    state.week2 = null;
+    state.week3 = null;
+    state.week4 = null;
+    state.week5 = null;
+    state.week6 = null;
+    state.week7 = null;
+    state.week8 = null;
+    return;
+  }
+  if (isWeek2BespokeMode(m.mode)) {
+    state.week2 = createWeek2GameState(m.mode, m.targetValue);
+    state.week1 = null;
+    state.week3 = null;
+    state.week4 = null;
+    state.week5 = null;
+    state.week6 = null;
+    state.week7 = null;
+    state.week8 = null;
+    return;
+  }
+  if (isWeek3BespokeMode(m.mode)) {
+    state.week3 = createWeek3GameState(m.mode, m.targetValue);
+    state.week1 = null;
+    state.week2 = null;
+    state.week4 = null;
+    state.week5 = null;
+    state.week6 = null;
+    state.week7 = null;
+    state.week8 = null;
+    return;
+  }
+  if (isWeek4BespokeMode(m.mode)) {
+    state.week4 = createWeek4GameState(m.mode, m.targetValue);
+    state.week1 = null;
+    state.week2 = null;
+    state.week3 = null;
+    state.week5 = null;
+    state.week6 = null;
+    state.week7 = null;
+    state.week8 = null;
+    return;
+  }
+  if (isWeek5BespokeMode(m.mode)) {
+    state.week5 = createWeek5GameState(m.mode, m.targetValue);
+    state.week1 = null;
+    state.week2 = null;
+    state.week3 = null;
+    state.week4 = null;
+    state.week6 = null;
+    state.week7 = null;
+    state.week8 = null;
+    return;
+  }
+  if (isWeek6BespokeMode(m.mode)) {
+    state.week6 = createWeek6GameState(m.mode, m.targetValue);
+    state.week1 = null;
+    state.week2 = null;
+    state.week3 = null;
+    state.week4 = null;
+    state.week5 = null;
+    state.week7 = null;
+    state.week8 = null;
+    return;
+  }
+  if (isWeek7BespokeMode(m.mode)) {
+    state.week7 = createWeek7GameState(m.mode, m.targetValue);
+    state.week1 = null;
+    state.week2 = null;
+    state.week3 = null;
+    state.week4 = null;
+    state.week5 = null;
+    state.week6 = null;
+    state.week8 = null;
+    return;
+  }
+  if (isWeek8BespokeMode(m.mode)) {
+    state.week8 = createWeek8GameState(m.mode, m.targetValue);
+    state.week1 = null;
+    state.week2 = null;
+    state.week3 = null;
+    state.week4 = null;
+    state.week5 = null;
+    state.week6 = null;
+    state.week7 = null;
+    return;
+  }
+  state.week1 = null;
+  state.week2 = null;
+  state.week3 = null;
+  state.week4 = null;
+  state.week5 = null;
+  state.week6 = null;
+  state.week7 = null;
+  state.week8 = null;
   switch (m.mode) {
     case 'ch1_voyage':
       state.ch1.targetDistance = m.targetValue;
       break;
     case 'ch2_docking':
-      state.ch2.junoAngles = state.ch2.junoAngles.slice(0, clamp(m.targetValue, 2, 4));
+      state.ch2.junoAngles = state.ch2.junoAngles.slice(0, clamp(m.targetValue, 2, 8));
       state.ch2.junoLocked = state.ch2.junoAngles.map(() => false);
       break;
     case 'ch2_zona':
@@ -672,7 +858,7 @@ export function startChapter(state: SimulationState, chapterId: ChapterId, prese
   state.gameState = 'playing';
   const openingMilestones: Record<ChapterId, string> = {
     1: 'Ovulation Complete — Navigate the Fallopian Channel to the Ampulla!',
-    2: 'Ampulla Reached — Pair IZUMO1 with All 4 Golden JUNO Receptors',
+    2: 'Ampulla Reached — Pair IZUMO1 with All 8 Golden JUNO Receptors',
     3: 'Molecular Assembly — Lock Organic Building Shapes into 5 Strands',
     4: 'Week 4 Neurulation — Zip the Active Glowing Neural Crest & Dodge Misfold Spores',
     5: 'Weeks 5–6 Organogenesis — Part 1: Nourish All Four Organ Primordia',
@@ -693,6 +879,14 @@ export function startDayMission(state: SimulationState, dayNumber: number, prese
 }
 
 export function getChapterProgress(state: SimulationState): number {
+  if (state.week1) return getWeek1Progress(state.week1);
+  if (state.week2) return getWeek2Progress(state.week2);
+  if (state.week3) return getWeek3Progress(state.week3);
+  if (state.week4) return getWeek4Progress(state.week4);
+  if (state.week5) return getWeek5Progress(state.week5);
+  if (state.week6) return getWeek6Progress(state.week6);
+  if (state.week7) return getWeek7Progress(state.week7);
+  if (state.week8) return getWeek8Progress(state.week8);
   switch (state.chapterId) {
     case 1:
       return clamp((state.ch1.distance / state.ch1.targetDistance) * 100, 0, 100);
@@ -730,6 +924,14 @@ export function getChapterProgress(state: SimulationState): number {
 }
 
 export function getEnergyMeter(state: SimulationState): { ratio: number; label: string } {
+  if (state.week1) return getWeek1Energy(state.week1);
+  if (state.week2) return getWeek2Energy(state.week2);
+  if (state.week3) return getWeek3Energy(state.week3);
+  if (state.week4) return getWeek4Energy(state.week4);
+  if (state.week5) return getWeek5Energy(state.week5);
+  if (state.week6) return getWeek6Energy(state.week6);
+  if (state.week7) return getWeek7Energy(state.week7);
+  if (state.week8) return getWeek8Energy(state.week8);
   switch (state.chapterId) {
     case 1:
       return { ratio: clamp(state.ch1.surgeEnergy / 100, 0, 1), label: 'Flagellar Surge' };
@@ -757,6 +959,30 @@ export function getEnergyMeter(state: SimulationState): { ratio: number; label: 
 }
 
 export function getPhaseLabel(state: SimulationState): string {
+  if (state.week1 && state.activeDayNumber) {
+    return getWeek1PhaseLabel(state.activeDayNumber, state.week1);
+  }
+  if (state.week2 && state.activeDayNumber) {
+    return getWeek2PhaseLabel(state.activeDayNumber, state.week2);
+  }
+  if (state.week3 && state.activeDayNumber) {
+    return getWeek3PhaseLabel(state.activeDayNumber, state.week3);
+  }
+  if (state.week4 && state.activeDayNumber) {
+    return getWeek4PhaseLabel(state.activeDayNumber, state.week4);
+  }
+  if (state.week5 && state.activeDayNumber) {
+    return getWeek5PhaseLabel(state.activeDayNumber, state.week5);
+  }
+  if (state.week6 && state.activeDayNumber) {
+    return getWeek6PhaseLabel(state.activeDayNumber, state.week6);
+  }
+  if (state.week7 && state.activeDayNumber) {
+    return getWeek7PhaseLabel(state.activeDayNumber, state.week7);
+  }
+  if (state.week8 && state.activeDayNumber) {
+    return getWeek8PhaseLabel(state.activeDayNumber, state.week8);
+  }
   const dayPrefix = state.activeDayNumber ? `Day ${state.activeDayNumber} · ` : '';
   switch (state.chapterId) {
     case 1:
@@ -795,6 +1021,14 @@ export function getPhaseLabel(state: SimulationState): string {
 }
 
 export function getLiveObjective(state: SimulationState): string {
+  if (state.week1) return getWeek1Objective(state.week1);
+  if (state.week2) return getWeek2Objective(state.week2);
+  if (state.week3) return getWeek3Objective(state.week3);
+  if (state.week4) return getWeek4Objective(state.week4);
+  if (state.week5) return getWeek5Objective(state.week5);
+  if (state.week6) return getWeek6Objective(state.week6);
+  if (state.week7) return getWeek7Objective(state.week7);
+  if (state.week8) return getWeek8Objective(state.week8);
   switch (state.chapterId) {
     case 1:
       return CHAPTERS[1].objective;
@@ -994,6 +1228,94 @@ export function stepSimulation(state: SimulationState, rawDt: number, input: Inp
   state.chapterElapsed += dt;
   if (state.graceTimer > 0) {
     state.graceTimer = Math.max(0, state.graceTimer - dt);
+  }
+
+  if (state.week1) {
+    stepWeek1Game(state, dt, input, out, {
+      awardScore,
+      applyDamage: (s, x, y, o, reason) => applyDamage(s, x, y, o as StepOutput, reason),
+      triggerMilestone: (s, text, o, spoken) => triggerMilestone(s, text, o as StepOutput | undefined, spoken),
+      spawnBurst,
+      finishChapter: (s, o) => finishChapter(s, o as StepOutput),
+    });
+    return out;
+  }
+
+  if (state.week2) {
+    stepWeek2Game(state, dt, input, out, {
+      awardScore,
+      applyDamage: (s, x, y, o, reason) => applyDamage(s, x, y, o as StepOutput, reason),
+      triggerMilestone: (s, text, o, spoken) => triggerMilestone(s, text, o as StepOutput | undefined, spoken),
+      spawnBurst,
+      finishChapter: (s, o) => finishChapter(s, o as StepOutput),
+    });
+    return out;
+  }
+
+  if (state.week3) {
+    stepWeek3Game(state, dt, input, out, {
+      awardScore,
+      applyDamage: (s, x, y, o, reason) => applyDamage(s, x, y, o as StepOutput, reason),
+      triggerMilestone: (s, text, o, spoken) => triggerMilestone(s, text, o as StepOutput | undefined, spoken),
+      spawnBurst,
+      finishChapter: (s, o) => finishChapter(s, o as StepOutput),
+    });
+    return out;
+  }
+
+  if (state.week4) {
+    stepWeek4Game(state, dt, input, out, {
+      awardScore,
+      applyDamage: (s, x, y, o, reason) => applyDamage(s, x, y, o as StepOutput, reason),
+      triggerMilestone: (s, text, o, spoken) => triggerMilestone(s, text, o as StepOutput | undefined, spoken),
+      spawnBurst,
+      finishChapter: (s, o) => finishChapter(s, o as StepOutput),
+    });
+    return out;
+  }
+
+  if (state.week5) {
+    stepWeek5Game(state, dt, input, out, {
+      awardScore,
+      applyDamage: (s, x, y, o, reason) => applyDamage(s, x, y, o as StepOutput, reason),
+      triggerMilestone: (s, text, o, spoken) => triggerMilestone(s, text, o as StepOutput | undefined, spoken),
+      spawnBurst,
+      finishChapter: (s, o) => finishChapter(s, o as StepOutput),
+    });
+    return out;
+  }
+
+  if (state.week6) {
+    stepWeek6Game(state, dt, input, out, {
+      awardScore,
+      applyDamage: (s, x, y, o, reason) => applyDamage(s, x, y, o as StepOutput, reason),
+      triggerMilestone: (s, text, o, spoken) => triggerMilestone(s, text, o as StepOutput | undefined, spoken),
+      spawnBurst,
+      finishChapter: (s, o) => finishChapter(s, o as StepOutput),
+    });
+    return out;
+  }
+
+  if (state.week7) {
+    stepWeek7Game(state, dt, input, out, {
+      awardScore,
+      applyDamage: (s, x, y, o, reason) => applyDamage(s, x, y, o as StepOutput, reason),
+      triggerMilestone: (s, text, o, spoken) => triggerMilestone(s, text, o as StepOutput | undefined, spoken),
+      spawnBurst,
+      finishChapter: (s, o) => finishChapter(s, o as StepOutput),
+    });
+    return out;
+  }
+
+  if (state.week8) {
+    stepWeek8Game(state, dt, input, out, {
+      awardScore,
+      applyDamage: (s, x, y, o, reason) => applyDamage(s, x, y, o as StepOutput, reason),
+      triggerMilestone: (s, text, o, spoken) => triggerMilestone(s, text, o as StepOutput | undefined, spoken),
+      spawnBurst,
+      finishChapter: (s, o) => finishChapter(s, o as StepOutput),
+    });
+    return out;
   }
 
   switch (state.chapterId) {
@@ -1252,7 +1574,7 @@ function stepChapter1(state: SimulationState, dt: number, input: InputSnapshot, 
 }
 
 // ============================================================================
-// CHAPTER 2: MOLECULAR FUSION (4 faster JUNO locks + intense Zona Shield)
+// CHAPTER 2: MOLECULAR FUSION (8 rotating JUNO locks + compact precision Zona Shield)
 // ============================================================================
 function stepChapter2(state: SimulationState, dt: number, input: InputSnapshot, out: StepOutput): void {
   const c = state.ch2;
@@ -1260,7 +1582,9 @@ function stepChapter2(state: SimulationState, dt: number, input: InputSnapshot, 
   const cy = WORLD_H * 0.5;
   const oocyteR = 132;
 
-  c.oocyteRotation += dt * (c.phase === 'docking' ? 0.78 + c.locksCompleted * 0.1 : 0.4);
+  // Reverse spin gently halfway through Stage 1 so all 8 receptor locks feel fresh and rhythmic
+  const spinDir = c.phase === 'docking' && c.locksCompleted >= 4 ? -1 : 1;
+  c.oocyteRotation += dt * spinDir * (c.phase === 'docking' ? 0.72 + c.locksCompleted * 0.065 : 0.42);
   c.dockCooldown = Math.max(0, c.dockCooldown - dt);
   c.pulseCooldown = Math.max(0, c.pulseCooldown - dt);
   c.invulnTimer = Math.max(0, c.invulnTimer - dt);
@@ -1271,11 +1595,11 @@ function stepChapter2(state: SimulationState, dt: number, input: InputSnapshot, 
 
   const orbitInput = (input.right || input.down ? 1 : 0) - (input.left || input.up ? 1 : 0);
   if (orbitInput !== 0) {
-    c.playerAngle = normalizeAngle(c.playerAngle + orbitInput * 2.9 * dt);
+    c.playerAngle = normalizeAngle(c.playerAngle + orbitInput * 2.95 * dt);
   } else if (input.pointerActive) {
     const targetA = Math.atan2(input.pointerY - cy, input.pointerX - cx);
     const diff = normalizeAngle(targetA - c.playerAngle);
-    c.playerAngle = normalizeAngle(c.playerAngle + clamp(diff, -5.0 * dt, 5.0 * dt));
+    c.playerAngle = normalizeAngle(c.playerAngle + clamp(diff, -5.2 * dt, 5.2 * dt));
   }
 
   const px = cx + Math.cos(c.playerAngle) * c.playerRadius;
@@ -1289,22 +1613,22 @@ function stepChapter2(state: SimulationState, dt: number, input: InputSnapshot, 
         id: state.nextEntityId++,
         angle: Math.random() * Math.PI * 2,
         dist: 430,
-        speed: 122 + c.locksCompleted * 22,
+        speed: 118 + c.locksCompleted * 14,
         state: 'inbound',
         vx: 0,
         vy: 0,
         tailPhase: Math.random() * 6,
       });
-      c.rivalSpawnTimer = 0.88;
+      c.rivalSpawnTimer = clamp(0.95 - c.locksCompleted * 0.04, 0.65, 0.95);
     }
 
     if (wantAction && c.dockCooldown <= 0) {
-      c.dockCooldown = 0.34;
+      c.dockCooldown = 0.3;
       let matchedIndex = -1;
       for (let i = 0; i < c.junoAngles.length; i++) {
         if (c.junoLocked[i]) continue;
         const worldJuno = normalizeAngle(c.junoAngles[i] + c.oocyteRotation);
-        if (angleDiff(c.playerAngle, worldJuno) < 0.27) {
+        if (angleDiff(c.playerAngle, worldJuno) < 0.24) {
           matchedIndex = i;
           break;
         }
@@ -1386,7 +1710,7 @@ function stepChapter2(state: SimulationState, dt: number, input: InputSnapshot, 
       for (let i = 0; i < c.rivals.length; i++) {
         const r = c.rivals[i];
         if (r.state !== 'inbound') continue;
-        if (r.dist < 285 && angleDiff(r.angle, c.playerAngle) < 0.72) {
+        if (r.dist < 285 && angleDiff(r.angle, c.playerAngle) < CH2_SHIELD_HALF_ARC + 0.06) {
           r.state = 'deflected';
           r.vx = Math.cos(r.angle) * 360;
           r.vy = Math.sin(r.angle) * 360;

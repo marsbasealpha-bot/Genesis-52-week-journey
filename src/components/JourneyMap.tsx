@@ -14,6 +14,7 @@ interface JourneyMapProps {
   onLaunchChapter: (chapterId: ChapterId) => void;
   onLaunchDay: (dayNumber: number) => void;
   onSpeak: (text: string) => void;
+  onOpenScript: () => void;
 }
 
 const ZOOM_STEPS = [1, 1.55, 2.25];
@@ -29,6 +30,7 @@ export function JourneyMap({
   onLaunchChapter,
   onLaunchDay,
   onSpeak,
+  onOpenScript,
 }: JourneyMapProps) {
   const [activeTab, setActiveTab] = useState<'map' | 'days'>(initialTab);
   const [selectedId, setSelectedId] = useState<ChapterId>(currentChapterId);
@@ -189,6 +191,15 @@ export function JourneyMap({
                 </button>
               </div>
             )}
+
+            <button
+              type="button"
+              data-testid="map-open-script-btn"
+              onClick={onOpenScript}
+              className="px-3.5 py-2 rounded-lg hud-panel hover:border-[#FCD34D]/60 text-xs font-semibold text-[#FEF08A] cursor-pointer whitespace-nowrap"
+            >
+              Audio Script
+            </button>
 
             <button
               type="button"
@@ -553,10 +564,8 @@ export function JourneyMap({
                   <div className="absolute inset-x-0 top-0 h-10 bg-gradient-to-b from-[#14060B]/90 to-transparent pointer-events-none" />
                   <div className="absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-[#14060B]/95 to-transparent pointer-events-none" />
                   <div className="absolute top-2.5 inset-x-3 flex items-center justify-between text-[10px] font-mono-tabular uppercase tracking-wider text-[#F4C4B2]/90">
-                    <span>DAY {selectedDay.day} FOOTAGE</span>
-                    <span className="text-[#FCD34D]">
-                      {Math.round(selectedDay.videoStart)}s–{Math.round(selectedDay.videoEnd)}s
-                    </span>
+                    <span>DAY {selectedDay.day} · {selectedDay.stageLabel}</span>
+                    <span className="text-[#FCD34D]">{selectedDay.sizeLabel}</span>
                   </div>
                   <div className="absolute bottom-2 inset-x-3 text-[11px] font-semibold text-[#FFF4EE] truncate">
                     {selectedDay.locationName}

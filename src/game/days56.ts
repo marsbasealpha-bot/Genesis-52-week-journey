@@ -2,6 +2,52 @@ import type { ChapterId } from './types';
 
 export interface DayMissionConfig {
   mode:
+    | 'day1_ciliary'
+    | 'day2_mucus'
+    | 'day3_stealth'
+    | 'day6_spindle'
+    | 'day7_hatch'
+    | 'day8_burrow'
+    | 'day9_territory'
+    | 'day10_amniotic'
+    | 'day11_capillary'
+    | 'day13_villi'
+    | 'day14_compass'
+    | 'day15_herding'
+    | 'day16_sorter'
+    | 'day17_shh_beam'
+    | 'day19_origami'
+    | 'day21_constellation'
+    | 'day24_cranial_iris'
+    | 'day25_cardiac_loop'
+    | 'day26_spinal_cascade'
+    | 'day28_twin_cups'
+    | 'day29_twin_lobe'
+    | 'day30_fgf_slingshot'
+    | 'day31_lens_focus'
+    | 'day32_lung_tree'
+    | 'day33_liver_forge'
+    | 'day34_paddle_press'
+    | 'day35_spine_chain'
+    | 'day36_four_valves'
+    | 'day37_melanin_mosaic'
+    | 'day38_ear_hillocks'
+    | 'day39_facial_merge'
+    | 'day40_synapse_chain'
+    | 'day41_ray_tracer'
+    | 'day42_joint_pendulum'
+    | 'day44_calcium_match'
+    | 'day45_posture_balance'
+    | 'day46_cornea_guard'
+    | 'day47_coronary_maze'
+    | 'day48_toe_popper'
+    | 'day49_caudal_vortex'
+    | 'day50_finger_piano'
+    | 'day51_glial_climber'
+    | 'day52_foramen_shunt'
+    | 'day53_gyro_labyrinth'
+    | 'day54_amniotic_stretch'
+    | 'day55_systems_blitz'
     | 'ch1_voyage'
     | 'ch2_docking'
     | 'ch2_zona'
@@ -13,7 +59,7 @@ export interface DayMissionConfig {
     | 'ch5_somites'
     | 'ch6_apoptosis'
     | 'ch6_awakening';
-  targetValue: number; // e.g. distance, strand count, beats, somites, or percent
+  targetValue: number; // e.g. gates, curtains, sectors, divisions, fissures, or percent
   speedScale: number;
   objectiveHint: string;
 }
@@ -58,10 +104,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 8.5,
     videoEnd: 15.0,
     scienceFact: 'The mature oocyte erupts from the ovarian follicle and is swept by delicate fimbriae into the fallopian channel.',
-    mode: 'ch1_voyage',
-    targetValue: 11500,
-    speedScale: 0.92,
-    objectiveHint: 'Navigate the opening ciliary currents and collect golden ATP pickups.',
+    mode: 'day1_ciliary',
+    targetValue: 10,
+    speedScale: 0.95,
+    objectiveHint: 'Surf the golden ciliary wave ribbon through 10 glowing flow gates and grab ATP pearls.',
   },
   {
     title: 'Cervical Mucus Gauntlet',
@@ -72,10 +118,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 15.0,
     videoEnd: 22.0,
     scienceFact: 'Only capacitated swimmers with hyperactivated flagella can shear through viscous cervical mucus webs.',
-    mode: 'ch1_voyage',
-    targetValue: 13500,
+    mode: 'day2_mucus',
+    targetValue: 8,
     speedScale: 0.96,
-    objectiveHint: 'Use Flagellar Surge (Space/Click) to shatter mucus webs and escape eddies.',
+    objectiveHint: 'Align with each glowing cyan mucus seam and tap Space/Click right before contact to shear through.',
   },
   {
     title: 'Macrophage Immune Patrol',
@@ -86,10 +132,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 22.0,
     videoEnd: 29.0,
     scienceFact: 'Mucosal macrophages patrol the reproductive tract, eliminating millions of slower cells before the ampulla.',
-    mode: 'ch1_voyage',
-    targetValue: 15500,
-    speedScale: 1.0,
-    objectiveHint: 'Dodge lunging macrophages and rescue companion swimmers to restore integrity.',
+    mode: 'day3_stealth',
+    targetValue: 3,
+    speedScale: 0.98,
+    objectiveHint: 'Slip past sweeping macrophage cones, hide in dark shadow pockets, and reach 3 golden ampulla exits.',
   },
   {
     title: 'IZUMO1–JUNO Receptor Lock',
@@ -101,9 +147,9 @@ const RAW_56_DAYS: DaySeed[] = [
     videoEnd: 35.5,
     scienceFact: 'Sperm IZUMO1 proteins bind specifically to egg JUNO receptors, initiating membrane fusion and diploid union.',
     mode: 'ch2_docking',
-    targetValue: 3,
+    targetValue: 6,
     speedScale: 0.95,
-    objectiveHint: 'Orbit the oocyte and lock 3 rotating golden JUNO receptor arcs.',
+    objectiveHint: 'Orbit the oocyte and lock 6 rotating golden JUNO receptor arcs.',
   },
   {
     title: 'Cortical Zona Hardening',
@@ -128,10 +174,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 42.0,
     videoEnd: 45.5,
     scienceFact: 'Roughly 24 to 30 hours after fertilization, the diploid zygote replicates its DNA and divides into two identical blastomeres.',
-    mode: 'ch3_tetris',
-    targetValue: 2,
-    speedScale: 0.92,
-    objectiveHint: 'Assemble and lock 2 complete nucleotide & lipid molecular strands.',
+    mode: 'day6_spindle',
+    targetValue: 4,
+    speedScale: 0.95,
+    objectiveHint: 'Wait for chromosomes to align emerald-gold on the metaphase equator and cleave 4 cell divisions.',
   },
   {
     title: 'Blastocyst Hatching & Adhesion',
@@ -142,10 +188,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 45.5,
     videoEnd: 50.0,
     scienceFact: 'The dividing ball of cells compacts into a morula, forms a fluid blastocoel, and hatches from the zona pellucida.',
-    mode: 'ch3_tetris',
-    targetValue: 3,
+    mode: 'day7_hatch',
+    targetValue: 8,
     speedScale: 0.96,
-    objectiveHint: 'Lock 3 molecular strands to drive rapid cleavage into a hatching blastocyst.',
+    objectiveHint: 'Orbit your curved paddle to rebound golden lysin sparks and shatter all 8 glowing zona shell cracks.',
   },
 
   // WEEK 2 (Days 8–14): Implantation, hCG Broadcast & Bilaminar Disc
@@ -158,10 +204,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 49.0,
     videoEnd: 53.0,
     scienceFact: 'Trophoblast cells burrow gently into the nutrient-rich uterine lining, anchoring the embryo for maternal blood exchange.',
-    mode: 'ch3_hcg',
-    targetValue: 65,
-    speedScale: 0.9,
-    objectiveHint: 'Track the moving Corpus Luteum and land emerald hCG signals past barrier spores.',
+    mode: 'day8_burrow',
+    targetValue: 5,
+    speedScale: 0.95,
+    objectiveHint: 'Carve trophoblast roots into 5 warm maternal capillaries while repelling leukocytes with Space/Click.',
   },
   {
     title: 'Syncytiotrophoblast Expansion',
@@ -172,10 +218,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 50.0,
     videoEnd: 54.0,
     scienceFact: 'Outer trophoblast cells fuse into the syncytiotrophoblast, secreting enzymes and early hCG hormone.',
-    mode: 'ch3_tetris',
-    targetValue: 3,
-    speedScale: 1.0,
-    objectiveHint: 'Lock 3 rapid bilayer strands to fortify the expanding trophoblast wall.',
+    mode: 'day9_territory',
+    targetValue: 6,
+    speedScale: 0.98,
+    objectiveHint: 'Expand from the safe embryonic core to capture 6 golden nutrient pockets while dodging lytic enzymes.',
   },
   {
     title: 'Amniotic Cavity Formation',
@@ -186,10 +232,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 51.0,
     videoEnd: 55.5,
     scienceFact: 'A protective fluid-filled amniotic sac opens above the epiblast layer to cushion the developing embryo.',
-    mode: 'ch3_hcg',
-    targetValue: 75,
-    speedScale: 0.95,
-    objectiveHint: 'Dodge crimson decay spores while sustaining hCG signal transmission.',
+    mode: 'day10_amniotic',
+    targetValue: 100,
+    speedScale: 0.96,
+    objectiveHint: 'Pump plasma (Space/Click/W) and vent pressure (S/Down) to hold the amniotic dome in emerald equilibrium.',
   },
   {
     title: 'Lacunar Capillary Networks',
@@ -200,10 +246,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 52.0,
     videoEnd: 56.5,
     scienceFact: 'Tiny maternal blood spaces called lacunae merge around the embryo, establishing the earliest uteroplacental flow.',
-    mode: 'ch3_tetris',
-    targetValue: 4,
-    speedScale: 1.02,
-    objectiveHint: 'Assemble 4 covalent strands under brisker molecular drop speed.',
+    mode: 'day11_capillary',
+    targetValue: 3,
+    speedScale: 1.0,
+    objectiveHint: 'Click capillary tiles (or WASD + Space) to rotate vessels and connect arterial flow across 3 vascular boards.',
   },
   {
     title: 'Rising hCG Biomarker Surge',
@@ -217,7 +263,7 @@ const RAW_56_DAYS: DaySeed[] = [
     mode: 'ch3_hcg',
     targetValue: 85,
     speedScale: 1.0,
-    objectiveHint: 'Break violet barrier spores and drive hCG concentration up to 85%.',
+    objectiveHint: 'Break violet barrier spores and drive emerald hCG concentration up to 85% in the Corpus Luteum.',
   },
   {
     title: 'Primary Chorionic Villi',
@@ -228,10 +274,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 55.0,
     videoEnd: 60.0,
     scienceFact: 'Finger-like chorionic villi sprout outward to maximize oxygen and nutrient transfer across the early placenta.',
-    mode: 'ch3_tetris',
-    targetValue: 4,
-    speedScale: 1.05,
-    objectiveHint: 'Lock 4 complex protein & nucleotide strands cleanly without matrix overflow.',
+    mode: 'day13_villi',
+    targetValue: 14,
+    speedScale: 1.0,
+    objectiveHint: 'Sprout and pulse living chorionic villi fronds to absorb 14 oxygen & ATP orbs while clearing violet toxins.',
   },
   {
     title: 'Prochordal Plate Axis',
@@ -242,10 +288,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 58.0,
     videoEnd: 63.0,
     scienceFact: 'A subtle thickening at the cranial end defines the head-to-tail body axis for the first time.',
-    mode: 'ch3_hcg',
-    targetValue: 100,
-    speedScale: 1.05,
-    objectiveHint: 'Reach 100% hCG broadcast while dodging fast crimson decay spores.',
+    mode: 'day14_compass',
+    targetValue: 6,
+    speedScale: 1.0,
+    objectiveHint: 'Guide the magnetic morphogen wand and pulse Space/Click to lock all 6 signaling dipoles toward Cranial North.',
   },
 
   // WEEK 3 (Days 15–21): Gastrulation, Three Germ Layers & Notochord
@@ -258,10 +304,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 63.0,
     videoEnd: 66.5,
     scienceFact: 'The primitive streak forms along the midline, orchestrating the migration of cells into three primary germ layers.',
-    mode: 'ch4_zipper',
-    targetValue: 6,
-    speedScale: 0.88,
-    objectiveHint: 'Zip 6 active dorsal midline nodes as the folds converge gold.',
+    mode: 'day15_herding',
+    targetValue: 14,
+    speedScale: 0.96,
+    objectiveHint: 'Herd 14 migrating epiblast cells into the glowing midline primitive groove with your morphogen halo.',
   },
   {
     title: 'Ectoderm, Mesoderm & Endoderm',
@@ -272,10 +318,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 64.5,
     videoEnd: 68.5,
     scienceFact: 'Gastrulation establishes the ectoderm (nervous system), mesoderm (heart & skeleton), and endoderm (internal organs).',
-    mode: 'ch3_tetris',
-    targetValue: 5,
-    speedScale: 1.06,
-    objectiveHint: 'Synthesize 5 trilaminar molecular strands in the assembly chamber.',
+    mode: 'day16_sorter',
+    targetValue: 16,
+    speedScale: 0.98,
+    objectiveHint: 'Aim the routing splitter (W/S, Mouse, or Space) to sort 16 stem cells into Ectoderm, Mesoderm, or Endoderm.',
   },
   {
     title: 'Notochord Signaling Rod',
@@ -286,24 +332,24 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 66.0,
     videoEnd: 70.0,
     scienceFact: 'The flexible notochord extends beneath the ectoderm, releasing sonic hedgehog signals that induce the neural plate.',
-    mode: 'ch4_zipper',
-    targetValue: 7,
-    speedScale: 0.92,
-    objectiveHint: 'Seal 7 axial signaling nodes while dodging crossing purple misfold spores.',
+    mode: 'day17_shh_beam',
+    targetValue: 2,
+    speedScale: 1.0,
+    objectiveHint: 'Click prism mirrors (or A/D + Space) to bounce the golden Sonic Hedgehog beam into all neural receptors across 2 boards.',
   },
   {
     title: 'Neural Plate Thickening',
     stageLabel: 'Early Neurula',
     sizeLabel: '1.1 mm',
     locationName: 'Dorsal Ectoderm',
-    chapterId: 4,
+    chapterId: 3,
     videoStart: 67.5,
     videoEnd: 71.5,
     scienceFact: 'Overlying ectoderm thickens into the slipper-shaped neural plate—the direct precursor of the brain and spinal cord.',
-    mode: 'ch4_zipper',
-    targetValue: 8,
-    speedScale: 0.95,
-    objectiveHint: 'Zip 8 converging neural plate nodes strictly on the active glowing target.',
+    mode: 'ch3_tetris',
+    targetValue: 4,
+    speedScale: 1.02,
+    objectiveHint: 'Rotate and lock 4 covalent ectodermal strands in the Molecular Matrix Stacker.',
   },
   {
     title: 'Neural Groove & Folding',
@@ -314,10 +360,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 68.5,
     videoEnd: 72.5,
     scienceFact: 'Elevated neural folds rise on either side of the central groove, bending inward toward the midline.',
-    mode: 'ch4_zipper',
-    targetValue: 9,
+    mode: 'day19_origami',
+    targetValue: 6,
     speedScale: 0.98,
-    objectiveHint: 'Seal 9 neural crest nodes as the dorsal groove narrows.',
+    objectiveHint: 'Tap Space/Click on the emerald fold band 6 times to curl both neural ridges symmetrically into an arch.',
   },
   {
     title: 'First Somite Pairs Appear',
@@ -331,7 +377,7 @@ const RAW_56_DAYS: DaySeed[] = [
     mode: 'ch5_somites',
     targetValue: 5,
     speedScale: 0.9,
-    objectiveHint: 'Lock 5 early dorsal somite pairs as the golden notochord wave passes over them.',
+    objectiveHint: 'Lock 5 early dorsal somite pairs as the golden notochord clock-wave sweeps past.',
   },
   {
     title: 'Angiogenic Blood Islands',
@@ -342,10 +388,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 71.0,
     videoEnd: 75.5,
     scienceFact: 'Twin endocardial tubes fuse into a single primitive heart tube as the first embryonic blood vessels interconnect.',
-    mode: 'ch4_heart',
-    targetValue: 4,
-    speedScale: 0.92,
-    objectiveHint: 'Wait for the green band and synchronize 4 opening cardiac pacemaker pulses.',
+    mode: 'day21_constellation',
+    targetValue: 8,
+    speedScale: 1.0,
+    objectiveHint: 'Weave around avascular dead zones to connect all 8 blood islands and close the vascular circuit back at Island 1.',
   },
 
   // WEEK 4 (Days 22–28): First Heartbeat, Neural Tube Closure & Limb Primordia
@@ -386,10 +432,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 73.0,
     videoEnd: 78.0,
     scienceFact: 'The cranial opening of the neural tube closes completely, sealing the fluid-filled cavity that shapes the forebrain.',
-    mode: 'ch4_zipper',
-    targetValue: 10,
-    speedScale: 1.04,
-    objectiveHint: 'Complete cranial neural tube closure across 10 rapid-oscillating crest folds.',
+    mode: 'day24_cranial_iris',
+    targetValue: 6,
+    speedScale: 1.0,
+    objectiveHint: 'Tap Space or Click on the emerald iris window 6 times to cinch all cranial folds smoothly shut.',
   },
   {
     title: 'Cardiac Looping Begins',
@@ -400,10 +446,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 75.0,
     videoEnd: 80.0,
     scienceFact: 'The straight heart tube bends into an S-shaped loop, positioning the future atria above the ventricles.',
-    mode: 'ch4_heart',
-    targetValue: 6,
+    mode: 'day25_cardiac_loop',
+    targetValue: 4,
     speedScale: 1.0,
-    objectiveHint: 'Synchronize 6 steady looping-heart pacemaker beats inside the green band.',
+    objectiveHint: 'Guide the sculpting wand over all 4 beating heart tube nodes & bend them cleanly into the S-loop sockets.',
   },
   {
     title: 'Posterior Neuropore Seals',
@@ -414,10 +460,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 77.0,
     videoEnd: 82.0,
     scienceFact: 'The lower spinal neuropore zips shut, completing the closed central nervous system blueprint.',
-    mode: 'ch4_zipper',
-    targetValue: 10,
-    speedScale: 1.06,
-    objectiveHint: 'Seal the entire 10-node dorsal tube cleanly against crossing misfold spores.',
+    mode: 'day26_spinal_cascade',
+    targetValue: 16,
+    speedScale: 1.0,
+    objectiveHint: 'Tap A/Left, W/Space, or D/Right (or Click a lane) as 16 caudal notes cross the emerald fusion bar.',
   },
   {
     title: 'Upper Limb Buds Emerge',
@@ -442,10 +488,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 84.0,
     videoEnd: 90.0,
     scienceFact: 'Paired otic pits (inner ears) and optic cups (eyes) take form as the embryo curls into its signature C-shape.',
-    mode: 'ch5_organs',
-    targetValue: 85,
-    speedScale: 0.95,
-    objectiveHint: 'Route colored morphogens into matching sensory and organ primordia.',
+    mode: 'day28_twin_cups',
+    targetValue: 6,
+    speedScale: 1.0,
+    objectiveHint: 'Steer mirrored twin cursors into all 6 bilateral Optic & Otic vesicle pairs and echo-lock with Space/Click.',
   },
 
   // WEEK 5 (Days 29–35): Rapid Organogenesis & Somite Segmentation
@@ -458,10 +504,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 88.0,
     videoEnd: 95.0,
     scienceFact: 'The forebrain divides into twin telencephalic vesicles that rapidly expand into the left and right cerebral hemispheres.',
-    mode: 'ch5_organs',
-    targetValue: 100,
-    speedScale: 0.96,
-    objectiveHint: 'Fill all 4 organ primordia to 100% while pulsing Space/Click to clear radicals.',
+    mode: 'day29_twin_lobe',
+    targetValue: 14,
+    speedScale: 1.0,
+    objectiveHint: 'Alternate A/Left (or Left Click) and D/Right (or Right Click) 14 times to expand both cerebral hemispheres in balance.',
   },
   {
     title: 'Lower Limb Buds Appear',
@@ -472,10 +518,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 94.0,
     videoEnd: 100.0,
     scienceFact: 'Lower leg buds emerge shortly after the arm buds, guided by fibroblast growth factor gradients.',
-    mode: 'ch5_somites',
-    targetValue: 6,
-    speedScale: 0.94,
-    objectiveHint: 'Lock 6 dorsal somite vertebrae pairs with the golden notochord signal wave.',
+    mode: 'day30_fgf_slingshot',
+    targetValue: 8,
+    speedScale: 1.0,
+    objectiveHint: 'Aim the elastic FGF-8 slingshot arc & launch 8 growth packets cleanly into the pulsing caudal leg bud pockets.',
   },
   {
     title: 'Lens Placodes Invaginate',
@@ -486,10 +532,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 99.0,
     videoEnd: 105.0,
     scienceFact: 'Surface ectoderm folds inward into each optic cup, crystallizing into the transparent lens of the eye.',
-    mode: 'ch5_organs',
-    targetValue: 100,
+    mode: 'day31_lens_focus',
+    targetValue: 2,
     speedScale: 1.0,
-    objectiveHint: 'Guide morphogens cleanly past seeker radicals into all 4 organ sites.',
+    objectiveHint: 'Rotate all 3 nested crystal lens rings onto the emerald focal axis & lock them across both Left and Right optic cups.',
   },
   {
     title: 'Primary Bronchial Lung Buds',
@@ -500,10 +546,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 104.0,
     videoEnd: 110.0,
     scienceFact: 'The respiratory diverticulum branches into left and right primary lung buds beside the looping heart.',
-    mode: 'ch5_somites',
-    targetValue: 7,
-    speedScale: 0.98,
-    objectiveHint: 'Time your pulses to seal 7 segmented somite pairs along the spinal curve.',
+    mode: 'day32_lung_tree',
+    targetValue: 10,
+    speedScale: 1.0,
+    objectiveHint: 'Select left/right bronchial tips & tap Space/Click on the emerald oxygen band 10 times to sprout balanced lung trees.',
   },
   {
     title: 'Hepatic Liver Cord Growth',
@@ -514,10 +560,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 109.0,
     videoEnd: 115.0,
     scienceFact: 'The embryonic liver expands rapidly, taking over primary red blood cell production for the growing circulation.',
-    mode: 'ch5_organs',
-    targetValue: 100,
-    speedScale: 1.02,
-    objectiveHint: 'Complete organ primordia nourishment while repelling blocker radicals.',
+    mode: 'day33_liver_forge',
+    targetValue: 10,
+    speedScale: 1.0,
+    objectiveHint: 'Scoop cyan Iron & amber Heme droplets and deliver them to the Hepatic Cord Forges to mint 10 newborn red blood cells.',
   },
   {
     title: 'Hand Plates Flatten',
@@ -528,10 +574,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 114.0,
     videoEnd: 120.0,
     scienceFact: 'The tips of the upper limb buds flatten into broad paddle-like hand plates containing future finger rays.',
-    mode: 'ch6_apoptosis',
-    targetValue: 6,
-    speedScale: 0.88,
-    objectiveHint: 'Dissolve 6 early amber webbing cells without striking the white cartilage rays.',
+    mode: 'day34_paddle_press',
+    targetValue: 2,
+    speedScale: 1.0,
+    objectiveHint: 'Glide the golden compression roller over all 5 raised limb ridges & flatten both hand plates smoothly to the emerald contour.',
   },
   {
     title: 'Thirty Somite Pairs Established',
@@ -542,10 +588,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 119.0,
     videoEnd: 125.0,
     scienceFact: 'Over thirty paired somites line the dorsal axis, organizing the future ribs, vertebrae, and skeletal muscles.',
-    mode: 'ch5_somites',
-    targetValue: 8,
+    mode: 'day35_spine_chain',
+    targetValue: 30,
     speedScale: 1.0,
-    objectiveHint: 'Lock all 8 major dorsal somite segments cleanly in sequence.',
+    objectiveHint: 'Steer the notochord head to collect golden paraxial blocks until 30 paired vertebral somites form without self-coiling.',
   },
 
   // WEEK 6 (Days 36–42): Four-Chamber Heart, Facial Arch Fusion & Digital Rays
@@ -558,10 +604,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 124.0,
     videoEnd: 130.0,
     scienceFact: 'Endocardial cushions and muscular septa divide the heart into four distinct upper and lower chambers.',
-    mode: 'ch4_heart',
-    targetValue: 6,
-    speedScale: 1.02,
-    objectiveHint: 'Synchronize 6 coordinated four-chamber heart beats inside the green band.',
+    mode: 'day36_four_valves',
+    targetValue: 12,
+    speedScale: 1.0,
+    objectiveHint: 'Open the Tricuspid, Pulmonary, Mitral & Aortic gates cleanly for 12 sequential blood pulses without backflow.',
   },
   {
     title: 'Retinal Pigment Appears',
@@ -572,10 +618,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 129.0,
     videoEnd: 135.0,
     scienceFact: 'Dark melanin pigment fills the outer retinal layer, making the developing eyes visibly distinct.',
-    mode: 'ch5_organs',
-    targetValue: 100,
-    speedScale: 1.04,
-    objectiveHint: 'Sustain all 4 organ buds through intensified metabolic radical waves.',
+    mode: 'day37_melanin_mosaic',
+    targetValue: 18,
+    speedScale: 1.0,
+    objectiveHint: 'Sweep your melanin brush across the outer retinal dome & pulse Space/Click to pigment all 18 epithelial cells.',
   },
   {
     title: 'External Ear Hillocks',
@@ -586,10 +632,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 134.0,
     videoEnd: 140.0,
     scienceFact: 'Six delicate auricular hillocks cluster around the first pharyngeal cleft to sculpt the outer ear.',
-    mode: 'ch5_somites',
-    targetValue: 8,
-    speedScale: 1.04,
-    objectiveHint: 'Lock all 8 cranial-to-caudal somite pairs with steady wave timing.',
+    mode: 'day38_ear_hillocks',
+    targetValue: 6,
+    speedScale: 1.0,
+    objectiveHint: 'Guide the sculpting wand over all 6 auricular hillocks & hold/tap Space/Click to snap them around the ear cleft.',
   },
   {
     title: 'Nasal Pits & Upper Lip Fusion',
@@ -600,10 +646,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 139.0,
     videoEnd: 145.0,
     scienceFact: 'Medial nasal and maxillary prominences migrate inward to merge seamlessly into the upper lip and philtrum.',
-    mode: 'ch5_organs',
-    targetValue: 100,
-    speedScale: 1.05,
-    objectiveHint: 'Deliver all morphogen signals while shielding organ sites from seekers.',
+    mode: 'day39_facial_merge',
+    targetValue: 6,
+    speedScale: 1.0,
+    objectiveHint: 'Press Space or Click on the emerald midline seam 6 times to fuse the nasal pits, philtrum, and upper lip.',
   },
   {
     title: 'First Reflexive Brainwaves',
@@ -614,10 +660,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 144.0,
     videoEnd: 150.0,
     scienceFact: 'Early synaptic connections link brainstem nuclei to spinal motor neurons, sparking the first spontaneous twitches.',
-    mode: 'ch4_zipper',
-    targetValue: 10,
-    speedScale: 1.08,
-    objectiveHint: 'Seal 10 rapid neural pathway nodes while avoiding misfold spores.',
+    mode: 'day40_synapse_chain',
+    targetValue: 2,
+    speedScale: 1.0,
+    objectiveHint: 'Click neurons (or A/D + Space) to aim every axon bridge into its neighbor and unleash 2 unbroken reflex cascades.',
   },
   {
     title: 'Digital Rays Condense',
@@ -628,10 +674,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 149.0,
     videoEnd: 155.0,
     scienceFact: 'Five radiating bars of cartilage condense inside each flattened hand plate—the blueprint of individual fingers.',
-    mode: 'ch6_apoptosis',
-    targetValue: 8,
-    speedScale: 0.94,
-    objectiveHint: 'Carve 8 interdigital webbing cells cleanly while protecting the cartilage rays.',
+    mode: 'day41_ray_tracer',
+    targetValue: 5,
+    speedScale: 1.0,
+    objectiveHint: 'Trace all 5 radiating hand-plate guides smoothly with the chondrocyte beam to condense five crisp finger cartilage rods.',
   },
   {
     title: 'Elbow & Wrist Flexion',
@@ -642,10 +688,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 154.0,
     videoEnd: 160.0,
     scienceFact: 'Forelimbs bend gracefully at the elbows, bringing both tiny hands forward over the beating heart.',
-    mode: 'ch5_somites',
+    mode: 'day42_joint_pendulum',
     targetValue: 8,
-    speedScale: 1.08,
-    objectiveHint: 'Complete rapid somite & neuromuscular alignment across all 8 spinal nodes.',
+    speedScale: 1.0,
+    objectiveHint: 'Tap Space or Click 8 times as both swinging forearms sweep cleanly into the emerald arc over the beating heart.',
   },
 
   // WEEK 7 (Days 43–49): Interdigital Apoptosis, Ossification & Eyelids
@@ -672,10 +718,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 163.0,
     videoEnd: 168.0,
     scienceFact: 'Osteoblasts begin replacing soft cartilage with mineralized bone in the clavicles and mandible.',
-    mode: 'ch3_tetris',
-    targetValue: 5,
-    speedScale: 1.08,
-    objectiveHint: 'Lock 5 mineralized molecular matrix strands to reinforce early ossification.',
+    mode: 'day44_calcium_match',
+    targetValue: 24,
+    speedScale: 1.0,
+    objectiveHint: 'Click matching Calcium, Phosphate & Collagen clusters (or WASD + Space) to ossify 24 bone crystals.',
   },
   {
     title: 'Trunk Straightens Gracefully',
@@ -686,10 +732,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 166.0,
     videoEnd: 171.0,
     scienceFact: 'The embryonic neck lengthens and the tightly curled dorsal spine begins straightening into an upright posture.',
-    mode: 'ch5_somites',
-    targetValue: 8,
-    speedScale: 1.1,
-    objectiveHint: 'Lock all 8 elongating vertebral somites cleanly on wave alignment.',
+    mode: 'day45_posture_balance',
+    targetValue: 100,
+    speedScale: 1.0,
+    objectiveHint: 'Counter-steer A/D or Mouse (Space/Click brace) to keep the uncurling spine balanced upright against fluid currents.',
   },
   {
     title: 'Eyelid Folds Arch Over Eyes',
@@ -700,10 +746,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 169.0,
     videoEnd: 174.0,
     scienceFact: 'Upper and lower eyelid folds grow toward each other to shield the delicate developing cornea.',
-    mode: 'ch6_apoptosis',
-    targetValue: 10,
+    mode: 'day46_cornea_guard',
+    targetValue: 12,
     speedScale: 1.0,
-    objectiveHint: 'Sculpt 10 webbing cells precisely without touching the pearl-white finger rays.',
+    objectiveHint: 'Hold Space or Click to slide eyelid curtains shut and deflect 12 incoming debris particles; release to breathe oxygen.',
   },
   {
     title: 'Coronary Vessels Vascularize',
@@ -714,10 +760,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 171.0,
     videoEnd: 176.0,
     scienceFact: 'Fine coronary arteries branch across the four-chambered heart muscle, sustaining 150+ beats per minute.',
-    mode: 'ch4_heart',
-    targetValue: 6,
-    speedScale: 1.06,
-    objectiveHint: 'Match 6 steady cardiac pulses inside the glowing green target band.',
+    mode: 'day47_coronary_maze',
+    targetValue: 10,
+    speedScale: 1.0,
+    objectiveHint: 'Steer the coronary arterial tip across the heart wall to nourish 10 myocardial beacons while weaving around blocked pockets.',
   },
   {
     title: 'Foot Plate Toe Rays Separate',
@@ -728,10 +774,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 173.0,
     videoEnd: 178.0,
     scienceFact: 'Apoptosis extends to the lower limbs, sculpting five distinct toes out of each flattened foot paddle.',
-    mode: 'ch6_apoptosis',
-    targetValue: 11,
-    speedScale: 1.02,
-    objectiveHint: 'Clear 11 interdigital cells while weaving around crossing stress spores.',
+    mode: 'day48_toe_popper',
+    targetValue: 16,
+    speedScale: 1.0,
+    objectiveHint: 'Aim across the 4 interdigital toe gaps & tap Space/Click to pop all 16 webbing bubbles and zap stress spores.',
   },
   {
     title: 'Embryonic Tail Regresses',
@@ -742,10 +788,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 175.0,
     videoEnd: 180.0,
     scienceFact: 'Constructive apoptosis absorbs the caudal embryonic tail into the base of the spine.',
-    mode: 'ch6_apoptosis',
-    targetValue: 12,
-    speedScale: 1.04,
-    objectiveHint: 'Sculpt all 12 amber interdigital cells cleanly to complete Week 7.',
+    mode: 'day49_caudal_vortex',
+    targetValue: 16,
+    speedScale: 1.0,
+    objectiveHint: 'Sweep your golden vortex cursor over all 16 caudal tail cells & hold/tap Space/Click to spiral them into the sacral base.',
   },
 
   // WEEK 8 (Days 50–56): Separated Digits, Complete Organ Blueprints & Fetal Awakening
@@ -758,10 +804,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 177.0,
     videoEnd: 182.0,
     scienceFact: 'Interdigital webbing has dissolved completely, leaving ten tiny separated fingers with nascent nail beds.',
-    mode: 'ch6_apoptosis',
-    targetValue: 12,
-    speedScale: 1.06,
-    objectiveHint: 'Carve all 12 interdigital cells cleanly while dodging fast inflammatory spores.',
+    mode: 'day50_finger_piano',
+    targetValue: 10,
+    speedScale: 1.0,
+    objectiveHint: 'Select each glowing finger pad (L5–R5) with A/D or Mouse & press Space/Click to play the 10-digit arpeggio.',
   },
   {
     title: 'Cortical Brain Folds Deepen',
@@ -772,10 +818,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 179.0,
     videoEnd: 184.0,
     scienceFact: 'Millions of newborn neurons migrate radially along glial fibers to establish the layered cerebral cortex.',
-    mode: 'ch5_organs',
-    targetValue: 100,
-    speedScale: 1.08,
-    objectiveHint: 'Route morphogen pulses to all 4 maturing organ hubs at peak speed.',
+    mode: 'day51_glial_climber',
+    targetValue: 1000,
+    speedScale: 1.0,
+    objectiveHint: 'Hop across the 3 radial glial fibers (A/D or Mouse) & dodge inhibitory blocks to climb to the Cortical Plate!',
   },
   {
     title: 'Foramen Ovale Circulation',
@@ -786,10 +832,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 181.0,
     videoEnd: 186.0,
     scienceFact: 'The specialized fetal foramen ovale routes oxygenated blood directly from the right atrium to the systemic circuit.',
-    mode: 'ch6_awakening',
-    targetValue: 5,
-    speedScale: 0.96,
-    objectiveHint: 'Harmonize 5 golden fetal heartbeat rings inside the green band.',
+    mode: 'day52_foramen_shunt',
+    targetValue: 12,
+    speedScale: 1.0,
+    objectiveHint: 'Flip the septal flap (W/S, Space, or Click) to shunt 12 crimson O₂ cells UP and violet CO₂ cells DOWN.',
   },
   {
     title: 'Semicircular Balance Canals',
@@ -800,10 +846,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 183.0,
     videoEnd: 188.0,
     scienceFact: 'Three orthogonal semicircular canals finish sculpting inside the inner ear, grounding future balance and motion.',
-    mode: 'ch5_somites',
-    targetValue: 8,
-    speedScale: 1.1,
-    objectiveHint: 'Align all 8 neuromuscular spinal segments with precision.',
+    mode: 'day53_gyro_labyrinth',
+    targetValue: 6,
+    speedScale: 1.0,
+    objectiveHint: 'Tilt the 3-axis vestibular canals with WASD or Mouse to roll the golden endolymph bead across all 6 cupula sensors.',
   },
   {
     title: 'Spontaneous Limb Motion',
@@ -814,10 +860,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 185.0,
     videoEnd: 190.5,
     scienceFact: 'Floating weightlessly in warm amniotic fluid, the embryo performs coordinated stretches and tiny hand movements.',
-    mode: 'ch6_awakening',
-    targetValue: 6,
+    mode: 'day54_amniotic_stretch',
+    targetValue: 8,
     speedScale: 1.0,
-    objectiveHint: 'Synchronize 6 harmonious fetal pulses inside the glowing green band.',
+    objectiveHint: 'Guide embryonic hands & feet into 8 glowing emerald amniotic pose rings and hold/tap Space or Click to stretch.',
   },
   {
     title: 'All Organ Blueprints Complete',
@@ -828,10 +874,10 @@ const RAW_56_DAYS: DaySeed[] = [
     videoStart: 188.0,
     videoEnd: 194.0,
     scienceFact: 'Every major external feature and internal organ primordium is now established in miniature, ready to grow and mature.',
-    mode: 'ch6_awakening',
-    targetValue: 6,
-    speedScale: 1.04,
-    objectiveHint: 'Complete 6 steady amniotic heartbeat synchronizations.',
+    mode: 'day55_systems_blitz',
+    targetValue: 10,
+    speedScale: 1.0,
+    objectiveHint: 'Aim over each glowing embryonic organ system (Brain, Heart, Lungs, Liver, Digits) & pulse Space/Click to verify all 10 checks!',
   },
   {
     title: 'Day 56: Fetal Awakening',

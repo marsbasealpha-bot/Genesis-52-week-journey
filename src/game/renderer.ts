@@ -1,6 +1,7 @@
 import { assetUrl } from './assets';
 import { WORLD_H, WORLD_W } from './chapters';
 import {
+  CH2_SHIELD_HALF_ARC,
   CH3_BOARD_X,
   CH3_BOARD_Y,
   CH3_CELL_SIZE,
@@ -15,6 +16,14 @@ import {
 } from './logic';
 import type { ParticlePool } from './particles';
 import type { MoleculeCellOffset, SimulationState } from './types';
+import { renderWeek1Game } from './week1Renderer';
+import { renderWeek2Game } from './week2Renderer';
+import { renderWeek3Game } from './week3Renderer';
+import { renderWeek4Game } from './week4Renderer';
+import { renderWeek5Game } from './week5Renderer';
+import { renderWeek6Game } from './week6Renderer';
+import { renderWeek7Game } from './week7Renderer';
+import { renderWeek8Game } from './week8Renderer';
 
 function drawOrganicSwimmer(
   ctx: CanvasRenderingContext2D,
@@ -221,25 +230,83 @@ export function renderSimulation(
     return;
   }
 
-  switch (state.chapterId) {
-    case 1:
-      renderChapter1(ctx, state);
-      break;
-    case 2:
-      renderChapter2(ctx, state);
-      break;
-    case 3:
-      renderChapter3(ctx, state);
-      break;
-    case 4:
-      renderChapter4(ctx, state);
-      break;
-    case 5:
-      renderChapter5(ctx, state);
-      break;
-    case 6:
-      renderChapter6(ctx, state);
-      break;
+  if (state.week1) {
+    renderWeek1Game(ctx, state, {
+      drawMicroscopicBackdrop,
+      drawVideoStillBackdrop,
+      drawOrganicSwimmer,
+      drawLabelPill,
+    });
+  } else if (state.week2) {
+    renderWeek2Game(ctx, state, {
+      drawMicroscopicBackdrop,
+      drawVideoStillBackdrop,
+      drawOrganicSwimmer,
+      drawLabelPill,
+    });
+  } else if (state.week3) {
+    renderWeek3Game(ctx, state, {
+      drawMicroscopicBackdrop,
+      drawVideoStillBackdrop,
+      drawOrganicSwimmer,
+      drawLabelPill,
+    });
+  } else if (state.week4) {
+    renderWeek4Game(ctx, state, {
+      drawMicroscopicBackdrop,
+      drawVideoStillBackdrop,
+      drawOrganicSwimmer,
+      drawLabelPill,
+    });
+  } else if (state.week5) {
+    renderWeek5Game(ctx, state, {
+      drawMicroscopicBackdrop,
+      drawVideoStillBackdrop,
+      drawOrganicSwimmer,
+      drawLabelPill,
+    });
+  } else if (state.week6) {
+    renderWeek6Game(ctx, state, {
+      drawMicroscopicBackdrop,
+      drawVideoStillBackdrop,
+      drawOrganicSwimmer,
+      drawLabelPill,
+    });
+  } else if (state.week7) {
+    renderWeek7Game(ctx, state, {
+      drawMicroscopicBackdrop,
+      drawVideoStillBackdrop,
+      drawOrganicSwimmer,
+      drawLabelPill,
+    });
+  } else if (state.week8) {
+    renderWeek8Game(ctx, state, {
+      drawMicroscopicBackdrop,
+      drawVideoStillBackdrop,
+      drawOrganicSwimmer,
+      drawLabelPill,
+    });
+  } else {
+    switch (state.chapterId) {
+      case 1:
+        renderChapter1(ctx, state);
+        break;
+      case 2:
+        renderChapter2(ctx, state);
+        break;
+      case 3:
+        renderChapter3(ctx, state);
+        break;
+      case 4:
+        renderChapter4(ctx, state);
+        break;
+      case 5:
+        renderChapter5(ctx, state);
+        break;
+      case 6:
+        renderChapter6(ctx, state);
+        break;
+    }
   }
 
   // Pooled particles render on top of world
@@ -627,12 +694,18 @@ function renderChapter2(ctx: CanvasRenderingContext2D, state: SimulationState): 
     ctx.stroke();
     ctx.restore();
 
-    // Expanding cortical shield pulse wave
+    // Expanding cortical shield pulse wave (matched to compact shield arc)
     if (c.shieldWaveRadius > 0) {
-      ctx.strokeStyle = 'rgba(103, 232, 249, 0.72)';
+      ctx.strokeStyle = 'rgba(103, 232, 249, 0.78)';
       ctx.lineWidth = 5;
       ctx.beginPath();
-      ctx.arc(cx, cy, c.shieldWaveRadius, c.playerAngle - 0.78, c.playerAngle + 0.78);
+      ctx.arc(
+        cx,
+        cy,
+        c.shieldWaveRadius,
+        c.playerAngle - (CH2_SHIELD_HALF_ARC + 0.08),
+        c.playerAngle + (CH2_SHIELD_HALF_ARC + 0.08)
+      );
       ctx.stroke();
     }
     drawLabelPill(ctx, 'ZONA PELLUCIDA SHIELD', cx, cy + oocyteR + 42, '#A5F3FC');
@@ -644,22 +717,24 @@ function renderChapter2(ctx: CanvasRenderingContext2D, state: SimulationState): 
     ctx.stroke();
   }
 
-  // JUNO receptor docking arcs during docking phase
+  // JUNO receptor docking arcs during docking phase (8 distinct receptors cleanly spaced)
   if (c.phase === 'docking') {
     for (let i = 0; i < c.junoAngles.length; i++) {
       const a = c.junoAngles[i] + c.oocyteRotation;
       const locked = c.junoLocked[i];
       ctx.save();
       ctx.strokeStyle = locked ? '#34D399' : '#FCD34D';
-      ctx.lineWidth = locked ? 8 : 11;
+      ctx.lineWidth = locked ? 7 : 10;
       ctx.lineCap = 'round';
       ctx.beginPath();
-      ctx.arc(cx, cy, oocyteR + 14, a - 0.26, a + 0.26);
+      ctx.arc(cx, cy, oocyteR + 14, a - 0.19, a + 0.19);
       ctx.stroke();
 
-      const jx = cx + Math.cos(a) * (oocyteR + 36);
-      const jy = cy + Math.sin(a) * (oocyteR + 36);
-      drawLabelPill(ctx, locked ? 'PAIRED' : 'JUNO', jx, jy, locked ? '#6EE7B7' : '#FDE68A');
+      if (!locked) {
+        const jx = cx + Math.cos(a) * (oocyteR + 36);
+        const jy = cy + Math.sin(a) * (oocyteR + 36);
+        drawLabelPill(ctx, `J${i + 1}`, jx, jy, '#FDE68A');
+      }
       ctx.restore();
     }
   }
@@ -717,7 +792,7 @@ function renderChapter2(ctx: CanvasRenderingContext2D, state: SimulationState): 
     ctx.lineWidth = 10;
     ctx.lineCap = 'round';
     ctx.beginPath();
-    ctx.arc(cx, cy, oocyteR + 48, c.playerAngle - 0.58, c.playerAngle + 0.58);
+    ctx.arc(cx, cy, oocyteR + 48, c.playerAngle - CH2_SHIELD_HALF_ARC, c.playerAngle + CH2_SHIELD_HALF_ARC);
     ctx.stroke();
     ctx.restore();
   }

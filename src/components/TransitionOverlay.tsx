@@ -144,14 +144,14 @@ export function TransitionOverlay({
             <div className="absolute top-3 inset-x-4 flex items-center justify-between text-[11px] font-mono-tabular tracking-wider uppercase text-[#F4C4B2]/90">
               <span>{activeDay ? `DAY ${activeDay.day} / 56 · ${activeDay.sizeLabel}` : chapter.shortTag}</span>
               <span className="text-[#FCD34D]">
-                Clip {Math.round(currentClip.start)}s–{Math.round(currentClip.end)}s
+                {activeDay ? activeDay.stageLabel : chapter.timelineLabel}
               </span>
             </div>
 
             {/* Clean English Clip Title & Caption at Bottom */}
             <div className="absolute bottom-3 inset-x-4">
               <div className="text-[10px] font-semibold uppercase tracking-widest text-[#F3B474]">
-                Informational Footage · {currentClip.label}
+                {currentClip.label}
               </div>
               <div className="text-xs sm:text-sm font-medium text-[#FFF5F0] leading-snug line-clamp-2 mt-0.5">
                 {currentClip.caption}
@@ -159,11 +159,11 @@ export function TransitionOverlay({
             </div>
           </div>
 
-          {/* Interactive Informational Video Clip Reel Selector */}
+          {/* Interactive Developmental Views Selector */}
           <div className="px-4 py-3 bg-[#17060D] border-b border-[#F4C4B2]/15">
             <div className="flex items-center justify-between text-[10px] font-mono-tabular uppercase tracking-widest text-[#F4C4B2]/70 mb-2">
-              <span>Informational Video Clips ({clipReel.length})</span>
-              <span>Select to Inspect</span>
+              <span>Developmental Views ({clipReel.length})</span>
+              <span>Select Stage</span>
             </div>
             <div className="flex flex-wrap gap-1.5" data-testid="video-clip-reel">
               {clipReel.map((clip, idx) => {
@@ -180,7 +180,7 @@ export function TransitionOverlay({
                         : 'bg-[#260E16] text-[#F4C4B2]/90 border-[#F4C4B2]/20 hover:border-[#FCD34D]/55'
                     }`}
                   >
-                    {idx + 1}. {clip.label}
+                    {idx + 1}. {clip.label.replace(/^\d+\.\s*/, '')}
                   </button>
                 );
               })}
@@ -299,7 +299,7 @@ export function TransitionOverlay({
                     <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
                     <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
                   </svg>
-                  <span>Audio Description</span>
+                  <span>Medical Briefing</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <button
